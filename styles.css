@@ -1,0 +1,29 @@
+.limelight-regular {
+  font-family: "Limelight", sans-serif;
+  font-weight: 400;
+  font-style: normal;
+}
+
+html {
+    margin: 0;
+    padding: 0;
+}
+
+.banner {
+    background-color: black;
+    color: whitesmoke;
+    margin: 0;
+    padding: 0;
+    width: auto;
+
+    
+}
+
+.barra-superior {
+    display: flex;
+}
+
+h1 {
+    font-family: "Limelight", sans-serif;
+    
+}
