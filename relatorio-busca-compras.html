@@ -4,6 +4,7 @@
 <head>
     <meta charset="UTF-8">
     <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <link rel="stylesheet" href="style.css">
     <title>Relatório</title>
 </head>
 
@@ -11,30 +12,50 @@
 
 
     <header>
-        <h1>Relatórios de Busca de Compras</h1>
-        <h2><a href="relatorio-busca-clientes.html">Busca de Clientes</a></h2>
-        <h2><a href="relatorio.html">Lista de Clientes</a></h2>
+        <nav>
+            <h2><a href="relatorio.html">Relatórios de clientes</a></h2>
+            <h2><a href="relatorio-busca-clientes.html">Busca de Clientes</a></h2>
+            <h2>Busca de Compras</h2>
+        </nav>
+        <h2><a href="index.html">Home</a></h2>
     </header>
 
 
     <main>
+        <h1>Buscar compras</h1>
         <form action="">
-            <label for="search">
-                <p>Buscar compras: </p>
-                <input type="text" placeholder="ID, Cliente, Data, Valor ou Produto">
-            </label>
 
-            <label for="submit">
-                <input type="submit" id="submit" value="Enviar">
-            </label>
+            <input type="text" placeholder="ID, Cliente, Valor ou Produto">
+            <input type="date" placeholder="Data">
+
+            <br>
+            <input type="submit" id="submit" value="Buscar">
+            <input type="submit" id="clear" value="Limpar">
+
         </form>
     </main>
 
 
     <footer>
-        <p>Nome da loja</p>
-        <p>Redes sociais</p>
-        <p>Formulário de contato</p>
+        <p>Phono</p>
+
+        <div>
+            <p>Redes sociais</p>
+            <img src="img/icon/facebook.png" alt="Facebook" class="redes-sociais"> <span>Phono</span>
+            <img src="img/icon/instagram.png" alt="Instagram" class="redes-sociais"> <span>@phono</span>
+            <img src="img/icon/x.png" alt="X" class="redes-sociais"> <span>@phono</span>
+        </div>
+
+        <div class="formulario">
+            <p>Formulário de contato</p>
+            <input type="text" placeholder="Nome">
+            <input type="email" placeholder="Seu Email">
+            <input type="textarea" placeholder="Assunto">
+            <input type="submit" id="submit" value="Enviar">
+        </div>
+
+
+
     </footer>
 
 

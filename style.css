@@ -1,0 +1,87 @@
+/* Header */
+
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+}
+
+
+header {
+    background-color: black;
+    display: flex;
+    align-items: center;
+    justify-content: space-between;
+    padding: 40px 20px;
+}
+
+header h1, header h2 {
+    color: white;
+    margin: 0;
+}
+
+header a {
+    color: rgb(100, 100, 218);
+}
+
+nav {
+    display: flex;
+    gap: 24px;
+    position: absolute;
+    left: 50%;
+    transform: translateX(-55%);
+}
+
+
+
+/* Main */
+
+
+
+h1{
+    text-align: center;
+    padding: 1em;
+}
+form{
+    text-align: center;
+    padding: 30px;
+}
+
+
+
+/* Footer */
+
+
+
+
+footer {
+    background-color: black;
+    display: flex;
+    align-items: flex-start;
+    justify-content: space-between;
+    padding: 16px 20px;
+    position: fixed;
+    bottom: 0;
+    left: 0;
+    width: 100%;
+}
+
+
+footer p, footer span {
+    color: white;
+    margin-bottom: 6px;
+    padding: 10px;
+}
+
+.redes-sociais {
+    width: 30px;
+    height: auto;
+}
+.formulario input{
+    display: flex;
+    flex-direction: column;
+    margin: 10px;
+}
+
+
+
