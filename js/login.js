@@ -12,8 +12,24 @@ form.addEventListener('submit', function (event) {
 
     const loginValido = usuarios.find(u => u.email === email && u.senha === password);
     if (loginValido) {
-        window.location.href = "relatorio.html"
+        localStorage.setItem('logado', true);
+
+        if(loginValido.admin === true){
+            localStorage.setItem('admin', true);
+        }
+
+        window.location.href = "index.html"
     } else {
         alert("Login inválido")
     }
+    
 })
+
+
+function isLogged(){
+    const logado = localStorage.getItem('logado');
+    if(logado){
+        window.location.href = "index.html";
+    }
+}
+document.addEventListener("DOMContentLoaded", isLogged);

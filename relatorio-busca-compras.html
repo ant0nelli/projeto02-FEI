@@ -25,13 +25,17 @@
         <h1>Buscar compras</h1>
         <form action="">
 
-            <input type="text" placeholder="ID, Cliente, Valor ou Produto">
+            <input type="text" placeholder="ID, Cliente, Valor ou Produto" id="input-buscar-compras">
             <input type="date" placeholder="Data">
 
             <br>
-            <input type="submit" id="submit" value="Buscar">
+            <button id="buscar-compras">Buscar</button>
             <input type="submit" id="clear" value="Limpar">
 
+
+            <div id="espaco-tabela"></div>
+            <table class="resultado-tabela"></table>
+            
         </form>
     </main>
 
@@ -59,7 +63,8 @@
     </footer>
 
 
-
+    <script src="js/dados.js"></script>
+    <script src="js/buscar-compras.js"></script>
 </body>
 
 </html>

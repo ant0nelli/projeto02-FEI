@@ -57,3 +57,20 @@ function listarClientes() {
         tabela.appendChild(tr);
     });
 }
+
+function isAdmin(){
+    const admin = localStorage.getItem('admin')
+    if(!admin){
+        alert("É necessário estar conectado a uma conta de administrador para acessar o painel de relatório.")
+        window.location.href = "index.html";
+    }
+}
+
+document.addEventListener("DOMContentLoaded", isAdmin);
+
+
+document.getElementById('logout').addEventListener('click', function(){
+    localStorage.removeItem('logado');
+    localStorage.removeItem('admin');
+    window.location.href = "index.html"
+});
