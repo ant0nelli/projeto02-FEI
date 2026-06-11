@@ -11,48 +11,52 @@
 <body>
 
 
-<header>
-    <nav>
-        <h2>Relatórios de clientes</h2>
-        <h2><a href="relatorio-busca-clientes.html">Busca de Clientes</a></h2>
-        <h2><a href="relatorio-busca-compras.html">Busca de Compras</a></h2>
-    </nav>
-    <h2><a href="index.html">Home</a></h2>
-</header>
+    <header>
+        <nav>
+            <h2>Relatórios de clientes</h2>
+            <h2><a href="relatorio-busca-clientes.html">Busca de Clientes</a></h2>
+            <h2><a href="relatorio-busca-compras.html">Busca de Compras</a></h2>
+        </nav>
+        <h2><a href="index.html">Home</a></h2>
+    </header>
 
 
     <main>
         <h1>Clientes cadastrados</h1>
-        <table id="clientes-cadastrados">
+        <button id="buscar-clientes-cadastrados">Buscar</button>
 
+        <div id="espaco-tabela"></div>
+
+        <table class="resultado-tabela">
+            
         </table>
     </main>
 
 
-<footer>
-    <p>Phono</p>
+    <footer>
+        <p>Phono</p>
 
-    <div>
-        <p>Redes sociais</p>
-        <img src="img/icon/facebook.png" alt="Facebook" class="redes-sociais"> <span>Phono</span>
-        <img src="img/icon/instagram.png" alt="Instagram" class="redes-sociais"> <span>@phono</span>
-        <img src="img/icon/x.png" alt="X" class="redes-sociais"> <span>@phono</span>
-    </div>
+        <div>
+            <p>Redes sociais</p>
+            <img src="img/icon/facebook.png" alt="Facebook" class="redes-sociais"> <span>Phono</span>
+            <img src="img/icon/instagram.png" alt="Instagram" class="redes-sociais"> <span>@phono</span>
+            <img src="img/icon/x.png" alt="X" class="redes-sociais"> <span>@phono</span>
+        </div>
 
-    <div class="formulario">
-        <p>Formulário de contato</p>
-        <input type="text" placeholder="Nome">
-        <input type="email" placeholder="Seu Email">
-        <input type="textarea" placeholder="Assunto">
-        <input type="submit" id="submit" value="Enviar">
-    </div>
-    
-    
-    
-</footer>
+        <div class="formulario">
+            <p>Formulário de contato</p>
+            <input type="text" placeholder="Nome">
+            <input type="email" placeholder="Seu Email">
+            <input type="textarea" placeholder="Assunto">
+            <input type="submit" id="submit" value="Enviar">
+        </div>
 
 
 
+    </footer>
+
+    <script src="js/dados.js"></script>
+    <script src="js/relatorio.js"></script>
 </body>
 
 </html>

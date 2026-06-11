@@ -22,43 +22,46 @@
 
 
     <main>
+        <h1>Buscar clientes</h1>
         <form action="">
-            <label for="search">
-                <h1>Buscar clientes</h1>
-                <input type="text" placeholder="Nome, ID, Email ou CPF" id="search">
-            </label>
 
-            <label for="submit">
-                <input type="submit" id="submit" value="Buscar">
-            </label>
+            <input type="text" placeholder="Nome, ID, Email ou CPF" id="input-buscar-clientes">
+
+
+
+            <button id="botao-buscar-clientes">Buscar</button>
+
         </form>
+        <div id="espaco-tabela"></div>
+        <table class="resultado-tabela"></table>
     </main>
 
 
-<footer>
-    <p>Phono</p>
+    <footer>
+        <p>Phono</p>
 
-    <div>
-        <p>Redes sociais</p>
-        <img src="img/icon/facebook.png" alt="Facebook" class="redes-sociais"> <span>Phono</span>
-        <img src="img/icon/instagram.png" alt="Instagram" class="redes-sociais"> <span>@phono</span>
-        <img src="img/icon/x.png" alt="X" class="redes-sociais"> <span>@phono</span>
-    </div>
+        <div>
+            <p>Redes sociais</p>
+            <img src="img/icon/facebook.png" alt="Facebook" class="redes-sociais"> <span>Phono</span>
+            <img src="img/icon/instagram.png" alt="Instagram" class="redes-sociais"> <span>@phono</span>
+            <img src="img/icon/x.png" alt="X" class="redes-sociais"> <span>@phono</span>
+        </div>
 
-    <div class="formulario">
-        <p>Formulário de contato</p>
-        <input type="text" placeholder="Nome">
-        <input type="email" placeholder="Seu Email">
-        <input type="textarea" placeholder="Assunto">
-        <input type="submit" id="submit" value="Enviar">
-    </div>
-    
-    
-    
-</footer>
+        <div class="formulario">
+            <p>Formulário de contato</p>
+            <input type="text" placeholder="Nome">
+            <input type="email" placeholder="Seu Email">
+            <input type="textarea" placeholder="Assunto">
+            <input type="submit" id="submit" value="Enviar">
+        </div>
 
 
 
+    </footer>
+
+
+    <script src="js/dados.js"></script>
+    <script src="js/buscar.js"></script>
 </body>
 
 </html>

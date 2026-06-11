@@ -4,6 +4,7 @@
 <head>
     <meta charset="UTF-8">
     <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <link rel="stylesheet" href="style.css">
     <title>Login</title>
 </head>
 
@@ -14,26 +15,31 @@
     </header>
     <main>
         <h1>Login</h1>
-        <form action="">
-            <label for="user_email">
-                Email: <input type="email" name="user_email" id="user_email">
+        <form action="" id="form-login">
+            <label for="user-email">
+                <img src="img/icon/email.webp" alt="" class="email-icon"> <input type="email" name="user-email"
+                    id="user-email" placeholder="Email">
             </label>
-
+            <br>
             <label for="user_password">
-                Senha: <input type="password" name="user_password" id="user_password">
+                <img src="img/icon/password.png" alt="" class="password-icon"> <input type="password"
+                    name="user-password" id="user-password" placeholder="Senha">
             </label>
-
+            <br>
             <label for="submit">
-                <input type="submit" id="submit" value="Enviar">
+                <input type="submit" id="submit" value="Login">
             </label>
-
+            <br>
             <a href="cadastro.html">Clique aqui para criar uma conta</a>
 
         </form>
+
+        <script src="js/dados.js"></script>
+        <script src="js/login.js"></script>
     </main>
 
     <footer>
-        
+
     </footer>
 
 
