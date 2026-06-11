@@ -1,29 +1,199 @@
-.limelight-regular {
-  font-family: "Limelight", sans-serif;
-  font-weight: 400;
-  font-style: normal;
+/* ===========================
+   VARIÁVEIS
+=========================== */
+:root {
+    --preto:   #0D0D0D;
+    --branco:  #fff9f1;
+    --dourado: #C8B84A;
+    --cinza:   #2A2A2A;
+    --vinho:   #8C3B2E;
+
+    --font-title: 'DM Serif Display', serif;
+    --font-body:  'DM Sans', sans-serif;
+    --font-mono:  'DM Mono', monospace;
+    --font-serif: 'Playfair Display', serif;
 }
 
-html {
+/* ===========================
+   RESET BÁSICO
+=========================== */
+*, *::before, *::after {
+    box-sizing: border-box;
     margin: 0;
     padding: 0;
 }
 
-.banner {
-    background-color: black;
-    color: whitesmoke;
-    margin: 0;
-    padding: 0;
-    width: auto;
+body {
+    background: var(--preto);
+    color: var(--branco);
+    font-family: var(--font-body);
+}
 
-    
+a {
+    color: var(--branco);
+    text-decoration: none;
+}
+
+/* ===========================
+   DEGRADÊ FIXO NO TOPO
+=========================== */
+.fade-topo {
+    position: fixed;
+    top: 0;
+    left: 0;
+    width: 100%;
+    height: 90px;
+    background: linear-gradient(
+        to bottom,
+        rgba(13, 13, 13, 0.95) 0%,
+        rgba(13, 13, 13, 0) 100%
+    );
+    pointer-events: none;
+    z-index: 100;
+    opacity: 0;
+    transition: opacity 0.4s ease;
+}
+
+.fade-topo.visivel {
+    opacity: 1;
+}
+
+/* ===========================
+   HERO / BANNER
+=========================== */
+.hero {
+    position: relative;
+    height: 100vh;
+    overflow: hidden;
+    display: flex;
+    flex-direction: column;
+}
+
+/* Textura de fundo com filtro dourado */
+.hero::before {
+    content: '';
+    position: absolute;
+    inset: 0;
+    background-image: url('./assets/img/vynil-background1.jpg');
+    background-attachment: scroll;
+    background-size: cover;
+    background-position: center;
+    filter: sepia(1) hue-rotate(10deg) saturate(1.5) brightness(0.55) opacity(0.35);
+    z-index: 0;
+}
+
+
+.hero > * {
+    position: relative;
+    z-index: 1;
 }
 
 .barra-superior {
     display: flex;
+    justify-content: space-between;
+    align-items: flex-start;
+    padding: 36px 48px 0;
+}
+
+/* Logo à esquerda */
+.nome-loja {
+    font-family: var(--font-title);
+    color: var(--dourado);
+    font-size: 1.6rem;
+    font-weight: 400;
+    letter-spacing: 1px;
+}
+
+.barra-direita {
+    display: flex;
+    flex-direction: column;
+    align-items: flex-end;
+    gap: 16px;
+}
+
+/* Botão login oval */
+.botao-login {
+    background: var(--dourado);
+    color: var(--preto);
+    font-family: var(--font-body);
+    font-weight: 600;
+    font-size: 0.95rem;
+    padding: 10px 28px;
+    border-radius: 50px;
+    transition: background 0.2s ease, transform 0.15s ease;
+    display: inline-block;
+}
+
+.botao-login:hover {
+    background: #d9c95a;
+    transform: scale(1.03);
+    color: var(--preto);
+}
+
+/* Menu vertical à direita */
+.menu-vertical {
+    display: flex;
+    flex-direction: column;
+    align-items: flex-end;
+    gap: 10px;
+}
+
+.menu-vertical a {
+    font-size: 0.95rem;
+    color: var(--branco);
+    opacity: 0.75;
+    transition: opacity 0.2s ease;
+    font-weight: 300;
+}
+
+.menu-vertical a:hover {
+    opacity: 1;
+}
+
+.texto-principal {
+    flex: 1;
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+    justify-content: center;
+    gap: 12px;
+    text-align: center;
+    padding: 0 48px;
 }
 
 h1 {
-    font-family: "Limelight", sans-serif;
-    
+    font-family: var(--font-title);
+    font-weight: 700;
+    color: var(--branco);
+    font-size: clamp(4rem, 12vw, 10rem);
+    line-height: 1;
+    letter-spacing: -1px;
+}
+
+
+.letra {
+    font-family: 'Cormorant Garamond', serif;
+    font-style: italic;
+    font-weight: 300;
+}
+
+.subtitle {
+    font-family: var(--font-body);
+    font-weight: 300;
+    font-size: clamp(0.85rem, 1.5vw, 1.1rem);
+    color: var(--branco);
+    opacity: 0.65;
+    letter-spacing: 2px;
+    text-transform: lowercase;
+}
+
+
+
+.secao-clara {
+    background: #fff;
+    color: #111;
+    padding: 80px 48px;
+    font-family: var(--font-body);
+    font-size: 1rem;
+    line-height: 1.8;
 }

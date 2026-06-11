@@ -7,26 +7,55 @@
     <link rel="preconnect" href="https://fonts.googleapis.com">
     <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
     <link href="https://fonts.googleapis.com/css2?family=Limelight&display=swap" rel="stylesheet">
+    <link href="https://fonts.googleapis.com/css2?family=Playfair+Display:ital,wght@0,700;1,700&family=DM+Sans:wght@300;400;500&display=swap" rel="stylesheet">
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=Bodoni+Moda:ital,opsz,wght@0,6..96,400..900;1,6..96,400..900&family=Cormorant+Garamond:ital,wght@0,300..700;1,300..700&display=swap" rel="stylesheet">
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=Anton&family=Bodoni+Moda:ital,opsz,wght@0,6..96,400..900;1,6..96,400..900&family=Cormorant+Garamond:ital,wght@0,300..700;1,300..700&display=swap" rel="stylesheet">
     
     <link rel="stylesheet" href="./styles.css">
 </head>
 
 <body>
-    <div class="banner">
 
-        <div class="barra-superior">
+    <!-- Degradê fixo no topo, aparece ao rolar -->
+    <div class="fade-topo" id="fade-topo"></div>
 
-            <p>Teste</p>
-            <p>Pesquisa</p>
-            <p>Login</p>
-        </div>
 
+    <section class="hero">
+
+
+        <header class="barra-superior">
+            <span class="nome-loja">Ranhura</span>
+
+            <div class="barra-direita">
+                <a href="./login.html" class="botao-login">Login</a>
+                <nav class="menu-vertical">
+                    <a href="./loja.html">Loja</a>
+                    <a href="./contato.html">Contato</a>
+                    <a href="./sobre.html">Sobre</a>
+                    <a href="./loja.html">Carrinho</a>
+                </nav>
+            </div>
+        </header>
+
+        <!-- título e subtítulo -->
         <div class="texto-principal">
-            <h1> P<i>h</i>ono </h1>
-            <p class="subtitle">Onde você compra coisas</p>
+            <h1>Discos   que   importam</h1>
+            <p class="subtitle">quando as linhas viram memórias</p>
         </div>
-    </div>
+
+        
+
+    </section>
+
+
+    <section class="secao-clara">
+        <p>Conteúdo da página...</p>
+    </section>
+
+    <script src="./scripts/main.js"></script>
 </body>
-
-
 </html>
