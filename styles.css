@@ -124,10 +124,6 @@ a {
     display: inline-block;
 }
 
-.carrinho-logo {
-    height: 40px;
-}
-
 .botao-login:hover {
     background: #d9c95a;
     transform: scale(1.03);

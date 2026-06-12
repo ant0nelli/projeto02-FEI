@@ -28,7 +28,3 @@ const compras = [
   { id: "CP009", cliente: "CL011", produto: "PD006", quantidade: 3, valor: 135.40, data: "2026-03-13" },
   { id: "CP010", cliente: "CL014", produto: "PD009", quantidade: 1, valor: 75.00, data: "2026-03-14" }
 ];
-
-const produtos =[
-  {id: "PD001", Nome: "Disco de Vinil", valor: 80, imagem: "", desc: "Disco de Vinil com playlist de músicas do Michael Jackson"}
-]
