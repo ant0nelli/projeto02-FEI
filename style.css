@@ -115,8 +115,60 @@ input {
 
 
 
+/* Produtos */
+/* Container dos produtos */
+#produtos {
+    display: flex;
+    flex-wrap: wrap;
+    gap: 20px;
+    justify-content: center;
+    padding: 20px;
+}
 
+/* Estilo do card */
+.produto-card {
+    border: 1px solid #ddd;
+    border-radius: 12px;
+    padding: 15px;
+    width: 250px;
+    text-align: center;
+    background: #fff;
+    transition: transform 0.2s;
+}
 
+.produto-card:hover {
+    transform: scale(1.05);
+    box-shadow: 0 4px 15px rgba(0,0,0,0.1);
+}
+
+.produto-img {
+    max-width: 100%;
+    border-radius: 8px;
+}
+
+.produto-preco {
+    font-weight: bold;
+    color: #2c3e50;
+    font-size: 1.2rem;
+    margin: 10px;
+}
+
+.produto-descricao{
+    font-size: 0.8em;
+}
+
+button {
+    margin: 5px;
+    padding: 8px 12px;
+    cursor: pointer;
+    border-radius: 5px;
+    border: none;
+    background-color: #3498db;
+    color: white;
+}
+h3{
+    margin: 15px;
+}
 
 /* Footer */
 

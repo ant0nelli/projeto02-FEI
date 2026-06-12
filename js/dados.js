@@ -28,3 +28,42 @@ const compras = [
   { id: "CP009", cliente: "CL011", produto: "PD006", quantidade: 3, valor: 135.40, data: "2026-03-13" },
   { id: "CP010", cliente: "CL014", produto: "PD009", quantidade: 1, valor: 75.00, data: "2026-03-14" }
 ];
+
+
+const produtos = [
+  {
+    id: "PD001",
+    nome: "Michael Jackson - Thriller",
+    preco: 120.00,
+    imagem: "img/produtos/thriller.jpg",
+    descricao: "Edição em vinil do álbum 'Thriller', com capa icônica e todas as faixas clássicas de Michael Jackson. Inclui encarte original."
+  },
+  {
+    id: "PD002",
+    nome: "The Beatles - Abbey Road",
+    preco: 150.00,
+    imagem: "img/produtos/abbey_road.webp",
+    descricao: "Vinil de 'Abbey Road' dos Beatles, remasterizado para audição em alta fidelidade. Ideal para colecionadores e amantes de rock clássico."
+  },
+  {
+    id: "PD003",
+    nome: "Pink Floyd - The Dark Side of the Moon",
+    preco: 160.00,
+    imagem: "img/produtos/dark_side.jpg",
+    descricao: "Vinil do álbum 'The Dark Side of the Moon', com mixagem analógica e capa com o icônico prisma. Perfeito para audição detalhada."
+  },
+  {
+    id: "PD004",
+    nome: "Nirvana - Nevermind",
+    preco: 130.00,
+    imagem: "img/produtos/nevermind.jpg",
+    descricao: "Vinil do clássico 'Nevermind' do Nirvana, trazendo o grunge dos anos 90 em edição de colecionador, com encarte ilustrado."
+  },
+  {
+    id: "PD005",
+    nome: "Fleetwood Mac - Rumours",
+    preco: 140.00,
+    imagem: "img/produtos/rumours.jpg",
+    descricao: "Disco de vinil de 'Rumours', da Fleetwood Mac, com som quente e capa icônica. Um verdadeiro clássico do rock/pop."
+  }
+];

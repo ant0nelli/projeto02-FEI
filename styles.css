@@ -130,6 +130,11 @@ a {
     color: var(--preto);
 }
 
+
+.carrinho-logo {
+    height: 40px;
+}
+
 /* Menu vertical à direita */
 .menu-vertical {
     display: flex;
