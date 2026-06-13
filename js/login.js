@@ -10,7 +10,9 @@ form.addEventListener('submit', function (event) {
     const password = document.getElementById('user-password').value
 
 
-    const loginValido = usuarios.find(u => u.email === email && u.senha === password);
+    const usuariosSalvos = JSON.parse(localStorage.getItem('usuarios')) || [];
+    const todosUsuarios  = [...usuarios, ...usuariosSalvos];
+    const loginValido    = todosUsuarios.find(u => u.email === email && u.senha === password);
     if (loginValido) {
         localStorage.setItem('logado', true);
         localStorage.setItem('idCliente', loginValido.id )
