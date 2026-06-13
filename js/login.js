@@ -13,11 +13,11 @@ form.addEventListener('submit', function (event) {
     const loginValido = usuarios.find(u => u.email === email && u.senha === password);
     if (loginValido) {
         localStorage.setItem('logado', true);
-
+        localStorage.setItem('idCliente', loginValido.id )
         if(loginValido.admin === true){
             localStorage.setItem('admin', true);
         }
-
+        
         window.location.href = "index.html"
     } else {
         alert("Login inválido")

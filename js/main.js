@@ -21,10 +21,6 @@ function isLogged(){
 
         carrinho.parentNode.insertBefore(link, carrinho);
         link.append(carrinho);
-
-        
-        
-
     }
 }
 isLogged();

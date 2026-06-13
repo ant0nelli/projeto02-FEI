@@ -9,7 +9,7 @@ function isLogged() {
         logout.innerText = 'Logout';
 
 
-        logout.addEventListener('click', function(){
+        logout.addEventListener('click', function () {
             localStorage.removeItem('logado');
             localStorage.removeItem('admin');
             window.location.href = 'index.html';
@@ -30,12 +30,44 @@ function criarCardProduto(produto) {
 
     card.innerHTML = `
         <img src="${produto.imagem}" alt="${produto.nome}" class="produto-img">
-        <h3>${produto.nome}</h3>
+        <h3 id="produto-nome">${produto.nome}</h3>
         <p class="produto-descricao">${produto.descricao}</p>
         <p class="produto-preco">R$ ${produto.preco.toFixed(2)}</p>
         <button>Comprar</button>
         <button>Adicionar ao carrinho</button>
     `;
+
+
+    card.querySelector('button').addEventListener('click', function () {
+        const logado = localStorage.getItem('logado');
+        if (!logado) {
+            alert("É necessário estar logado para fazer uma compra.")
+            window.location.href = 'login.html';
+        } else {
+
+            const idCliente = localStorage.getItem('idCliente');
+
+
+            const comprasSalvas = JSON.parse(localStorage.getItem('compras')) || [];
+            const todasCompras = [...compras, ...comprasSalvas];
+
+
+            const novaCompra = {id: 'CP' + String(todasCompras.length + 1).padStart(3, '0'), cliente: idCliente, produto: produto.id, quantidade: 1, valor: produto.preco, data: new Date().toLocaleDateString('pt-BR')}
+            console.log(produto);
+
+            comprasSalvas.push(novaCompra);
+            localStorage.setItem('compras', JSON.stringify(comprasSalvas));
+
+
+            alert('Compra do produto ' + produto.nome + ' realizada com sucesso!');
+
+        }
+
+    });
+
+
+
+
 
     return card;
 }
@@ -46,4 +78,5 @@ document.addEventListener("DOMContentLoaded", function () {
         container.appendChild(criarCardProduto(produto));
     });
 });
+
 

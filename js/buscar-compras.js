@@ -9,7 +9,11 @@ function buscarCompras() {
     const tabela = document.querySelector('.resultado-tabela');
     tabela.innerHTML = '';
 
-    const resultado = compras.filter(u =>
+    const comprasSalvas = JSON.parse(localStorage.getItem('compras')) || [];
+    const todasCompras = [...compras, ...comprasSalvas];
+
+
+    const resultado = todasCompras.filter(u =>
         u.cliente.toLowerCase().includes(valor) ||
         u.valor.toString().includes(valor) ||
         u.produto.toLowerCase().includes(valor) ||
@@ -73,7 +77,7 @@ function buscarCompras() {
         tr.appendChild(tdProduto);
         tr.appendChild(tdID);
         tr.appendChild(tdQuantidade);
-        
+
 
         tabela.appendChild(tr);
     });
