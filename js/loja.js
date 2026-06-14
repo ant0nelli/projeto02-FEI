@@ -67,12 +67,16 @@ card.innerHTML = `
 
   //  });
 
-
+    card.addEventListener('click', function () { //redireciona para a página do produto passando as infos
+        window.location.href = `produto.html?id=${produto.id}`;
+    });
 
 
 
     return card;
 }
+
+
 
 document.addEventListener("DOMContentLoaded", function () {
     const container = document.getElementById('produtos');

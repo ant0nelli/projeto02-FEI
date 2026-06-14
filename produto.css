@@ -1,0 +1,78 @@
+
+
+.produto-detalhe {
+    display: flex;
+    flex-wrap: wrap;
+    gap: 40px;
+    max-width: 1000px;
+    margin: 60px auto;
+    padding: 0 20px;
+    align-items: flex-start;
+}
+
+/* Imagem do produto */
+#produto-img {
+    flex: 1 1 350px;
+    max-width: 100%;
+    border-radius: 12px;
+    border: 1px solid #ddd;
+}
+
+/* Coluna de informações */
+.produto-info-detalhe {
+    flex: 1 1 350px;
+    display: flex;
+    flex-direction: column;
+}
+
+#produto-nome {
+    text-align: left;
+    padding: 0;
+    margin-bottom: 8px;
+    font-size: 2rem;
+}
+
+#produto-genero-lancamento {
+    color: #888;
+    font-size: 0.95rem;
+    margin-bottom: 20px;
+}
+
+#produto-preco {
+    font-weight: bold;
+    color: #2c3e50;
+    font-size: 1.8rem;
+    margin-bottom: 20px;
+}
+
+#produto-descricao {
+    font-size: 1rem;
+    line-height: 1.6;
+    color: #444;
+    margin-bottom: 30px;
+}
+
+/* Botões da página de produto ocupam a largura toda */
+.produto-info-detalhe button {
+    width: 100%;
+    padding: 14px;
+    font-size: 1rem;
+    margin: 6px 0;
+}
+
+/* Responsiv */
+@media (max-width: 768px) {
+    .produto-detalhe {
+        flex-direction: column;
+        margin: 30px auto;
+    }
+
+    #produto-nome {
+        text-align: center;
+    }
+
+    #produto-genero-lancamento,
+    #produto-preco {
+        text-align: center;
+    }
+}
