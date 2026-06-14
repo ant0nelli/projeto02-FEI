@@ -43,6 +43,6 @@ form.addEventListener('submit', function (event) {
     usuariosSalvos.push(novoUsuario);
     localStorage.setItem('usuarios', JSON.stringify(usuariosSalvos));
 
-    alert('Cadastro realizado com sucesso! Seu ID é ' + novoId);
+    alert('Cadastro realizado com sucesso!');
     window.location.href = 'login.html';
 });

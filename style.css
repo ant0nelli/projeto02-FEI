@@ -1,3 +1,17 @@
+:root {
+    --preto:   #0D0D0D;
+    --branco:  #fff9f1;
+    --dourado: #C8B84A;
+    --cinza:   rgb(42,42,42);
+    --vinho:   #8C3B2E;
+
+    --font-title: 'DM Serif Display', serif;
+    --font-body:  'DM Sans', sans-serif;
+    --font-mono:  'DM Mono', monospace;
+    --font-serif: 'Playfair Display', serif;
+}
+
+
 /* Header */
 
 * {
@@ -129,14 +143,69 @@ input {
 
 /* Estilo do card */
 .produto-card {
+    display: grid;
     border: 1px solid #ddd;
-    border-radius: 12px;
+    border-radius: 8px;
     padding: 15px;
-    width: 250px;
-    text-align: center;
-    background: #fff;
+    width: 25vw;
+    height: 25vw;
     transition: transform 0.2s;
+    overflow: hidden;
+    position: relative;
 }
+
+    .produto-overlay {
+        background: rgba(42,42,42, 0.75);
+        position: absolute;
+        inset: 0;
+        color: #fff;
+        display: flex;
+        flex-direction: column;
+        justify-content: space-between; /* topo vai pra cima, descrição pra baixo */
+        align-items: center;
+        text-align: center;
+        padding: 16px;
+        transition: opacity 0.3s ease;
+        opacity: 0;
+    }
+
+    .produto-overlay-topo {
+        flex: 1;
+        display: flex;
+        flex-direction: column;
+        justify-content: center; /* nome+info centralizados no espaço restante */
+        align-items: center;
+}
+
+        .produto-card:hover .produto-overlay {
+            opacity: 1;
+        }
+
+.produto-descricao {
+    font-size: 0.8em;
+    font-family: var(--font-body);
+    text-align: center;
+    width: 100%;
+    margin: 0 0 2vw 0; /* remove o margin-top: auto */
+
+}
+
+
+
+    .produto-nome {
+        font-family: var(--font-body);
+        font-weight: 800;
+        font-size: 2rem;
+    }
+
+    .produto-info {
+        font-family: var(--font-mono);
+    }
+
+
+
+
+
 
 .produto-card:hover {
     transform: scale(1.05);
@@ -155,9 +224,7 @@ input {
     margin: 10px;
 }
 
-.produto-descricao {
-    font-size: 0.8em;
-}
+
 
 button {
     margin: 5px;

@@ -28,42 +28,44 @@ function criarCardProduto(produto) {
     const card = document.createElement('div');
     card.className = 'produto-card';
 
-    card.innerHTML = `
-        <img src="${produto.imagem}" alt="${produto.nome}" class="produto-img">
-        <h3 id="produto-nome">${produto.nome}</h3>
+card.innerHTML = `
+    <img src="${produto.imagem}" alt="disco ${produto.nome}" class="produto-img">
+    <div class="produto-overlay">
+        <div class="produto-overlay-topo">
+            <p class="produto-nome">${produto.nome}</p>
+            <p class="produto-info"><span class="produto-genero">${produto.genero}</span> - <span class="produto-lancamento">${produto.lancamento}</span></p>
+        </div>
         <p class="produto-descricao">${produto.descricao}</p>
-        <p class="produto-preco">R$ ${produto.preco.toFixed(2)}</p>
-        <button>Comprar</button>
-        <button>Adicionar ao carrinho</button>
-    `;
+    </div>
+`;
 
 
-    card.querySelector('button').addEventListener('click', function () {
-        const logado = localStorage.getItem('logado');
-        if (!logado) {
-            alert("É necessário estar logado para fazer uma compra.")
-            window.location.href = 'login.html';
-        } else {
+  //  card.querySelector('button').addEventListener('click', function () {
+   //    const logado = localStorage.getItem('logado');
+   //    if (!logado) {
+   //        alert("É necessário estar logado para fazer uma compra.")
+   //        window.location.href = 'login.html';
+   //    } else {
 
-            const idCliente = localStorage.getItem('idCliente');
-
-
-            const comprasSalvas = JSON.parse(localStorage.getItem('compras')) || [];
-            const todasCompras = [...compras, ...comprasSalvas];
+   //        const idCliente = localStorage.getItem('idCliente');
 
 
-            const novaCompra = {id: 'CP' + String(todasCompras.length + 1).padStart(3, '0'), cliente: idCliente, produto: produto.id, quantidade: 1, valor: produto.preco, data: new Date().toLocaleDateString('pt-BR')}
-            console.log(produto);
-
-            comprasSalvas.push(novaCompra);
-            localStorage.setItem('compras', JSON.stringify(comprasSalvas));
+   //        const comprasSalvas = JSON.parse(localStorage.getItem('compras')) || [];
+   //        const todasCompras = [...compras, ...comprasSalvas];
 
 
-            alert('Compra do produto ' + produto.nome + ' realizada com sucesso!');
+   //        const novaCompra = {id: 'CP' + String(todasCompras.length + 1).padStart(3, '0'), cliente: idCliente, produto: produto.id, quantidade: 1, valor: produto.preco, data: new Date().toLocaleDateString('pt-BR')}
+   //        console.log(produto);
 
-        }
+   //        comprasSalvas.push(novaCompra);
+   //        localStorage.setItem('compras', JSON.stringify(comprasSalvas));
 
-    });
+
+   //        alert('Compra do produto ' + produto.nome + ' realizada com sucesso!');
+
+   //    }
+
+  //  });
 
 
 

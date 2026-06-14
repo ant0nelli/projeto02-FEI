@@ -34,36 +34,46 @@ const produtos = [
   {
     id: "PD001",
     nome: "Michael Jackson - Thriller",
+    lancamento: 1982,
+    genero: "pop",
     preco: 120.00,
-    imagem: "img/produtos/thriller.jpg",
+    imagem: "assets/img/produtos/thriller.jpg",
     descricao: "Edição em vinil do álbum 'Thriller', com capa icônica e todas as faixas clássicas de Michael Jackson. Inclui encarte original."
   },
-  {
-    id: "PD002",
-    nome: "The Beatles - Abbey Road",
-    preco: 150.00,
-    imagem: "img/produtos/abbey_road.webp",
-    descricao: "Vinil de 'Abbey Road' dos Beatles, remasterizado para audição em alta fidelidade. Ideal para colecionadores e amantes de rock clássico."
+ {
+  id: "PD002",
+  nome: "The Beatles - Abbey Road",
+  genero: "rock",
+  lancamento: 1969,
+  preco: 150.00,
+  imagem: "assets/img/produtos/abbey_road.webp",
+  descricao: "Vinil de 'Abbey Road' dos Beatles, remasterizado para audição em alta fidelidade. Ideal para colecionadores e amantes de rock clássico."
   },
   {
     id: "PD003",
     nome: "Pink Floyd - The Dark Side of the Moon",
+    lancamento: 1973,
+    genero: "rock",
     preco: 160.00,
-    imagem: "img/produtos/dark_side.jpg",
+    imagem: "assets/img/produtos/dark_side.jpg",
     descricao: "Vinil do álbum 'The Dark Side of the Moon', com mixagem analógica e capa com o icônico prisma. Perfeito para audição detalhada."
   },
   {
     id: "PD004",
     nome: "Nirvana - Nevermind",
+    lancamento: 1991,
+    genero: "rock",
     preco: 130.00,
-    imagem: "img/produtos/nevermind.jpg",
+    imagem: "assets/img/produtos/nevermind.jpg",
     descricao: "Vinil do clássico 'Nevermind' do Nirvana, trazendo o grunge dos anos 90 em edição de colecionador, com encarte ilustrado."
   },
   {
     id: "PD005",
     nome: "Fleetwood Mac - Rumours",
+    lancamento: 1977,
+    genero: "rock",
     preco: 140.00,
-    imagem: "img/produtos/rumours.jpg",
+    imagem: "assets/img/produtos/rumours.jpg",
     descricao: "Disco de vinil de 'Rumours', da Fleetwood Mac, com som quente e capa icônica. Um verdadeiro clássico do rock/pop."
   }
 ];

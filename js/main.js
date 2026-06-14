@@ -7,7 +7,7 @@ function isLogged(){
 
         const carrinho = document.createElement('img');
         
-        carrinho.src = "img/icon/cart-shopping-sharp-solid-full.svg";
+        carrinho.src = "./assets/icon/cart-shopping-sharp-solid-full.svg";
         carrinho.alt = 'Carrinho de compras';
 
         botao.replaceWith(carrinho);
