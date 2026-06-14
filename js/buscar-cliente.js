@@ -4,16 +4,33 @@ document.getElementById('botao-buscar-clientes').addEventListener('click', busca
 function buscarClientes() {
     document.getElementById('espaco-tabela').style.display = 'none';
     event.preventDefault();
-    const valor = document.getElementById('input-buscar-clientes').value;
-    console.log(valor);
+
+
+
+
+    const nomeCliente = document.getElementById('cliente-nome').value.trim().toLowerCase();
+    const idCliente = document.getElementById('cliente-id').value.trim().toLowerCase();
+    const emailCliente = document.getElementById('cliente-email').value.trim().toLowerCase();
+    const cpfCliente = document.getElementById('cliente-cpf').value;
+
+
     const tabela = document.querySelector('.resultado-tabela');
     tabela.innerHTML = '';
 
-    const resultado = usuarios.filter(u =>
-        u.nome.toLowerCase().includes(valor) ||
-        u.email.toLowerCase().includes(valor) ||
-        u.cpf.includes(valor) ||
-        u.id.toLowerCase().includes(valor)
+
+    //Buscar tanto no array já criado anteriormente em dados.js como também nos usuários novos salvos no LocalStorage
+    const usuariosSalvos = JSON.parse(localStorage.getItem('usuarios')) || [];
+    const todosUsuarios = [...usuarios, ...usuariosSalvos];
+
+
+    const resultado = todosUsuarios.filter(u => {
+        if (nomeCliente && !u.nome.toLowerCase().includes(nomeCliente)) return false;
+        if (idCliente && !u.id.toLowerCase().includes(idCliente)) return false;
+        if (emailCliente && !u.email.toLowerCase().includes(emailCliente)) return false;
+        if (cpfCliente && !u.cpf.includes(cpfCliente)) return false;
+
+        return true;
+    }
     );
 
 
@@ -59,3 +76,19 @@ function buscarClientes() {
     });
 
 }
+
+function isAdmin() {
+    const admin = localStorage.getItem('admin')
+    if (!admin) {
+        alert("É necessário estar conectado a uma conta de administrador para acessar o painel de relatório.")
+        window.location.href = "index.html";
+    }
+}
+
+document.addEventListener("DOMContentLoaded", isAdmin);
+
+document.getElementById('logout').addEventListener('click', function () {
+    localStorage.removeItem('logado');
+    localStorage.removeItem('admin');
+    window.location.href = "index.html"
+});

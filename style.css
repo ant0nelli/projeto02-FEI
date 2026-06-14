@@ -1,13 +1,13 @@
 :root {
-    --preto:   #0D0D0D;
-    --branco:  #fff9f1;
+    --preto: #0D0D0D;
+    --branco: #fff9f1;
     --dourado: #C8B84A;
-    --cinza:   rgb(42,42,42);
-    --vinho:   #8C3B2E;
+    --cinza: rgb(42, 42, 42);
+    --vinho: #8C3B2E;
 
     --font-title: 'DM Serif Display', serif;
-    --font-body:  'DM Sans', sans-serif;
-    --font-mono:  'DM Mono', monospace;
+    --font-body: 'DM Sans', sans-serif;
+    --font-mono: 'DM Mono', monospace;
     --font-serif: 'Playfair Display', serif;
 }
 
@@ -93,7 +93,7 @@ input {
 
 
 
-/* Relatório */
+/* Relatórios */
 
 .resultado-tabela {
     width: 100%;
@@ -125,9 +125,63 @@ input {
 }
 
 #espaco-tabela {
-    min-height: 1000px;
+    min-height: 600px;
 }
 
+
+
+
+
+
+/*Layout formulário  */
+.formulario-busca {
+    display: flex;
+    flex-wrap: wrap;
+    justify-content: center;
+    gap: 5px 15px;
+    /* 5px de espaço vertical, 15px entre as colunas */
+    max-width: 900px;
+    /* Mantém o formulário no meio da tela */
+    margin: 0 auto;
+    padding: 30px 20px;
+}
+
+.formulario-busca::before {
+    content: "";
+    width: 100%;
+    order: 98;
+}
+
+.formulario-busca label {
+    width: calc(33.333% - 15px);
+    text-align: left;
+    justify-content: center;
+    margin-left: 5px;
+    font-weight: bold;
+    color: var(--cinza);
+    align-self: flex-end;
+    margin-top: 15px;
+    margin-bottom: 0;
+    display: block;
+}
+
+.formulario-busca input {
+    width: calc(33.333% - 15px);
+    padding: 12px;
+    border: 1px solid #ccc;
+    border-radius: 6px;
+    box-sizing: border-box;
+    background-color: white;
+    font-family: var(--font-body);
+    height: 45px;
+}
+
+/* Estilo e posição dos Botões */
+.formulario-busca button {
+    order: 99;
+    margin: 25px 10px 0 10px;
+    width: 120px;
+}
 
 
 
@@ -154,53 +208,56 @@ input {
     position: relative;
 }
 
-    .produto-overlay {
-        background: rgba(42,42,42, 0.75);
-        position: absolute;
-        inset: 0;
-        color: #fff;
-        display: flex;
-        flex-direction: column;
-        justify-content: space-between; /* topo vai pra cima, descrição pra baixo */
-        align-items: center;
-        text-align: center;
-        padding: 16px;
-        transition: opacity 0.3s ease;
-        opacity: 0;
-    }
-
-    .produto-overlay-topo {
-        flex: 1;
-        display: flex;
-        flex-direction: column;
-        justify-content: center; /* nome+info centralizados no espaço restante */
-        align-items: center;
+.produto-overlay {
+    background: rgba(42, 42, 42, 0.75);
+    position: absolute;
+    inset: 0;
+    color: #fff;
+    display: flex;
+    flex-direction: column;
+    justify-content: space-between;
+    /* topo vai pra cima, descrição pra baixo */
+    align-items: center;
+    text-align: center;
+    padding: 16px;
+    transition: opacity 0.3s ease;
+    opacity: 0;
 }
 
-        .produto-card:hover .produto-overlay {
-            opacity: 1;
-        }
+.produto-overlay-topo {
+    flex: 1;
+    display: flex;
+    flex-direction: column;
+    justify-content: center;
+    /* nome+info centralizados no espaço restante */
+    align-items: center;
+}
+
+.produto-card:hover .produto-overlay {
+    opacity: 1;
+}
 
 .produto-descricao {
     font-size: 0.8em;
     font-family: var(--font-body);
     text-align: center;
     width: 100%;
-    margin: 0 0 2vw 0; /* remove o margin-top: auto */
+    margin: 0 0 2vw 0;
+    /* remove o margin-top: auto */
 
 }
 
 
 
-    .produto-nome {
-        font-family: var(--font-body);
-        font-weight: 800;
-        font-size: 2rem;
-    }
+.produto-nome {
+    font-family: var(--font-body);
+    font-weight: 800;
+    font-size: 2rem;
+}
 
-    .produto-info {
-        font-family: var(--font-mono);
-    }
+.produto-info {
+    font-family: var(--font-mono);
+}
 
 
 
@@ -213,8 +270,10 @@ input {
 }
 
 .produto-img {
-    max-width: 100%;
+    height: 500px;
+    width: 100%;
     border-radius: 8px;
+    object-fit: contain;
 }
 
 .produto-preco {

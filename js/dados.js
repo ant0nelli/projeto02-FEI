@@ -17,16 +17,16 @@ const usuarios = [
 ];
 
 const compras = [
-  { id: "CP001", cliente: "CL015", produto: "PD001", quantidade: 3, valor: 150.00, data: "2026-03-05" },
-  { id: "CP002", cliente: "CL003", produto: "PD004", quantidade: 2, valor: 89.90, data: "2026-03-06" },
-  { id: "CP003", cliente: "CL011", produto: "PD002", quantidade: 1, valor: 45.50, data: "2026-03-07" },
-  { id: "CP004", cliente: "CL008", produto: "PD007", quantidade: 5, valor: 320.00, data: "2026-03-08" },
-  { id: "CP005", cliente: "CL012", produto: "PD003", quantidade: 2, valor: 99.99, data: "2026-03-09" },
-  { id: "CP006", cliente: "CL015", produto: "PD010", quantidade: 1, valor: 550.00, data: "2026-03-10" },
-  { id: "CP007", cliente: "CL006", produto: "PD005", quantidade: 4, valor: 180.75, data: "2026-03-11" },
-  { id: "CP008", cliente: "CL015", produto: "PD008", quantidade: 2, valor: 210.00, data: "2026-03-12" },
-  { id: "CP009", cliente: "CL011", produto: "PD006", quantidade: 3, valor: 135.40, data: "2026-03-13" },
-  { id: "CP010", cliente: "CL014", produto: "PD009", quantidade: 1, valor: 75.00, data: "2026-03-14" }
+  { id: "CP001", cliente: "CL015", produto: "PD001", quantidade: 3, valor: 150.00, data: "05/03/2026" },
+  { id: "CP002", cliente: "CL003", produto: "PD004", quantidade: 2, valor: 89.90, data: "06/03/2026" },
+  { id: "CP003", cliente: "CL011", produto: "PD002", quantidade: 1, valor: 45.50, data: "08/03/2026" },
+  { id: "CP004", cliente: "CL008", produto: "PD007", quantidade: 5, valor: 320.00, data: "10/03/2026" },
+  { id: "CP005", cliente: "CL012", produto: "PD003", quantidade: 2, valor: 99.99, data: "15/03/2026" },
+  { id: "CP006", cliente: "CL015", produto: "PD010", quantidade: 1, valor: 550.00, data: "20/03/2026" },
+  { id: "CP007", cliente: "CL006", produto: "PD005", quantidade: 4, valor: 180.75, data: "26/03/2026" },
+  { id: "CP008", cliente: "CL015", produto: "PD008", quantidade: 2, valor: 210.00, data: "30/03/2026" },
+  { id: "CP009", cliente: "CL011", produto: "PD006", quantidade: 3, valor: 135.40, data: "04/04/2026" },
+  { id: "CP010", cliente: "CL014", produto: "PD009", quantidade: 1, valor: 75.00, data: "04/04/2026" }
 ];
 
 
@@ -35,7 +35,7 @@ const produtos = [
     id: "PD001",
     nome: "Michael Jackson - Thriller",
     lancamento: 1982,
-    genero: "pop",
+    genero: "Pop",
     preco: 120.00,
     imagem: "assets/img/produtos/thriller.jpg",
     descricao: "Edição em vinil do álbum 'Thriller', com capa icônica e todas as faixas clássicas de Michael Jackson. Inclui encarte original."
@@ -43,7 +43,7 @@ const produtos = [
  {
   id: "PD002",
   nome: "The Beatles - Abbey Road",
-  genero: "rock",
+  genero: "Rock",
   lancamento: 1969,
   preco: 150.00,
   imagem: "assets/img/produtos/abbey_road.webp",
@@ -53,25 +53,25 @@ const produtos = [
     id: "PD003",
     nome: "Pink Floyd - The Dark Side of the Moon",
     lancamento: 1973,
-    genero: "rock",
+    genero: "Rock",
     preco: 160.00,
-    imagem: "assets/img/produtos/dark_side.jpg",
+    imagem: "assets/img/produtos/dark_side.jpeg",
     descricao: "Vinil do álbum 'The Dark Side of the Moon', com mixagem analógica e capa com o icônico prisma. Perfeito para audição detalhada."
   },
   {
     id: "PD004",
     nome: "Nirvana - Nevermind",
     lancamento: 1991,
-    genero: "rock",
+    genero: "Rock",
     preco: 130.00,
-    imagem: "assets/img/produtos/nevermind.jpg",
+    imagem: "assets/img/produtos/nevermind.webp",
     descricao: "Vinil do clássico 'Nevermind' do Nirvana, trazendo o grunge dos anos 90 em edição de colecionador, com encarte ilustrado."
   },
   {
     id: "PD005",
     nome: "Fleetwood Mac - Rumours",
     lancamento: 1977,
-    genero: "rock",
+    genero: "Rock",
     preco: 140.00,
     imagem: "assets/img/produtos/rumours.jpg",
     descricao: "Disco de vinil de 'Rumours', da Fleetwood Mac, com som quente e capa icônica. Um verdadeiro clássico do rock/pop."

@@ -4,22 +4,41 @@ document.getElementById('buscar-compras').addEventListener('click', buscarCompra
 function buscarCompras() {
     document.getElementById('espaco-tabela').style.display = 'none';
     event.preventDefault();
-    const valor = document.getElementById('input-buscar-compras').value;
-    console.log(valor);
+
+
+    //Separar os inputs do relatorio de buscar compra
+    const filtroId = document.getElementById('input-id-compra').value.trim().toLowerCase();
+    const filtroCliente = document.getElementById('input-id-cliente').value.trim().toLowerCase();
+    const filtroProduto = document.getElementById('input-id-produto').value.trim().toLowerCase();
+    const filtroData = document.getElementById('input-data').value;
+    const filtroQnt = document.getElementById('input-quantidade').value;
+    const filtroPreco = document.getElementById('input-preco').value;
+
+
     const tabela = document.querySelector('.resultado-tabela');
     tabela.innerHTML = '';
+
 
     const comprasSalvas = JSON.parse(localStorage.getItem('compras')) || [];
     const todasCompras = [...compras, ...comprasSalvas];
 
 
-    const resultado = todasCompras.filter(u =>
-        u.cliente.toLowerCase().includes(valor) ||
-        u.valor.toString().includes(valor) ||
-        u.produto.toLowerCase().includes(valor) ||
-        u.id.toLowerCase().includes(valor) ||
-        u.data.includes(valor)
-    );
+    const resultado = todasCompras.filter(c => {
+
+        if (filtroId && !c.id.toLowerCase().includes(filtroId)) return false;
+
+        if (filtroCliente && !c.cliente.toLowerCase().includes(filtroCliente)) return false;
+
+        if (filtroData && c.data !== filtroData) return false;
+
+        if (filtroPreco && parseFloat(c.valor) !== parseFloat(filtroPreco)) return false;
+
+        if (filtroQnt && c.quantidade !== parseInt(filtroQnt)) return false;
+
+        if (filtroProduto && !c.produto.toLowerCase().includes(filtroProduto)) return false;
+
+        return true;
+    });
 
 
     // Header
@@ -83,3 +102,19 @@ function buscarCompras() {
     });
 
 }
+
+function isAdmin() {
+    const admin = localStorage.getItem('admin')
+    if (!admin) {
+        alert("É necessário estar conectado a uma conta de administrador para acessar o painel de relatório.")
+        window.location.href = "index.html";
+    }
+}
+
+document.addEventListener("DOMContentLoaded", isAdmin);
+
+document.getElementById('logout').addEventListener('click', function () {
+    localStorage.removeItem('logado');
+    localStorage.removeItem('admin');
+    window.location.href = "index.html"
+});

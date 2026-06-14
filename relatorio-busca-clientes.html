@@ -18,18 +18,31 @@
             <h2><a href="relatorio-busca-compras.html">Busca de Compras</a></h2>
         </nav>
         <h2><a href="index.html">Home</a></h2>
+        <h2><button id="logout">Logout</button></h2>
     </header>
 
 
     <main>
         <h1>Buscar clientes</h1>
-        <form action="">
+        <form onsubmit="return false" class="formulario-busca">
 
-            <input type="text" placeholder="Nome, ID, Email ou CPF" id="input-buscar-clientes">
+            <label for="cliente-nome">Nome</label>
+            <input type="text" id="cliente-nome" placeholder="João da Silva">
+
+            <label for="cliente-id">ID</label>
+            <input type="text" id="cliente-id" placeholder="CL001">
+
+            <label for="cliente-email">Email</label>
+            <input type="text" id="cliente-email" placeholder="joao.silva@email.com">
+
+            <label for="cliente-cpf">CPF</label>
+            <input type="text" id="cliente-cpf" placeholder="12345678900">
 
 
 
             <button id="botao-buscar-clientes">Buscar</button>
+            <button type="reset" id="btn-limpar">Limpar</button>
+
 
         </form>
         <div id="espaco-tabela"></div>

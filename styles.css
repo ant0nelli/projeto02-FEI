@@ -135,6 +135,20 @@ a {
     height: 40px;
 }
 
+/* Botão logout igual ao botão login */
+#botao-logout {
+    background: var(--dourado);
+    color: var(--preto);
+    font-family: var(--font-body);
+    font-weight: 600;
+    font-size: 0.70rem;
+    padding: 10px 20px;
+    border-radius: 50px;
+    transition: background 0.2s ease, transform 0.15s ease;
+    display: inline-block;
+}
+
+
 /* Menu vertical à direita */
 .menu-vertical {
     display: flex;

@@ -6,6 +6,11 @@ function listarClientes() {
     document.getElementById('espaco-tabela').style.display = 'none';
     const tabela = document.querySelector('.resultado-tabela');
     tabela.innerHTML = ''; 
+
+    const usuariosSalvos = JSON.parse(localStorage.getItem('usuarios')) || [];
+    const todosUsuarios = [...usuarios, ...usuariosSalvos]; 
+
+    console.log(todosUsuarios);
     
 
     // Criar o cabeçalho
@@ -34,7 +39,7 @@ function listarClientes() {
 
 
     
-    usuarios.forEach(usuario => {
+    todosUsuarios.forEach(usuario => {
         const tr = document.createElement('tr');
 
         const tdEmail = document.createElement('td');
