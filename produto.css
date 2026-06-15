@@ -1,4 +1,16 @@
+:root {
+    --preto:   #0D0D0D;
+    --branco:  #fff9f1;
+    --dourado: #C8B84A;
+    --cinza:   #2A2A2A;
+    --vinho:   #8C3B2E;
 
+    --font-title: 'Oswald', sans-serif;
+    --font-logo: 'Alien Block', sans-serif;
+    --font-body:  'DM Sans', sans-serif;
+    --font-mono:  'IBM Plex Mono', monospace;
+    --font-serif: 'Fraunces', serif;
+}
 
 .produto-detalhe {
     display: flex;
@@ -58,6 +70,66 @@
     padding: 14px;
     font-size: 1rem;
     margin: 6px 0;
+}
+
+
+footer {
+    background-color: var(--preto);
+    display: grid;
+    grid-template-columns: 1fr 1fr 16vw;
+    justify-content: space-between;
+    padding: 40px 24px;
+    font-family: var(--font-mono);
+    color: var(--branco)
+}
+
+.redes img {
+    height: 20px;
+    
+}
+
+.titulo-footer {
+    font-weight: 450;
+    margin-bottom: 30px;
+}
+
+
+.formulario-footer {
+    display: flex;
+    flex-direction: column;
+}
+
+.formulario-footer input,
+.formulario-footer textarea {
+    border: 1px;
+    outline: none;
+    font-family: var(--font-mono);
+    background: var(--cinza);
+    color: #898989;
+}
+
+.formulario-footer textarea {
+    margin-top: 15px;
+    height: 50px;
+    width: 350px;
+}
+
+.formulario-footer #submit {
+    margin-top: 15px;
+    width: 64px;
+    height: 30px;
+    border: 20px;
+    border-color: var(--branco);
+    color: var(--branco);
+}
+
+/* Logo à esquerda */
+.nome-loja {
+    font-family: var(--font-logo);
+    color: var(--dourado);
+    font-size: 1.6rem;
+    font-weight: 400;
+    letter-spacing: 1px;
 }
 
 /* Responsiv */
