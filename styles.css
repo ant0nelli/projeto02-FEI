@@ -8,10 +8,11 @@
     --cinza:   #2A2A2A;
     --vinho:   #8C3B2E;
 
-    --font-title: 'DM Serif Display', serif;
+    --font-title: 'Oswald', sans-serif;
+    --font-logo: 'Alien Block', sans-serif;
     --font-body:  'DM Sans', sans-serif;
-    --font-mono:  'DM Mono', monospace;
-    --font-serif: 'Playfair Display', serif;
+    --font-mono:  'IBM Plex Mono', monospace;
+    --font-serif: 'Fraunces', serif;
 }
 
 /* ===========================
@@ -24,7 +25,7 @@
 }
 
 body {
-    background: var(--preto);
+
     color: var(--branco);
     font-family: var(--font-body);
 }
@@ -35,33 +36,10 @@ a {
 }
 
 /* ===========================
-   DEGRADÊ FIXO NO TOPO
-=========================== */
-.fade-topo {
-    position: fixed;
-    top: 0;
-    left: 0;
-    width: 100%;
-    height: 90px;
-    background: linear-gradient(
-        to bottom,
-        rgba(13, 13, 13, 0.95) 0%,
-        rgba(13, 13, 13, 0) 100%
-    );
-    pointer-events: none;
-    z-index: 100;
-    opacity: 0;
-    transition: opacity 0.4s ease;
-}
-
-.fade-topo.visivel {
-    opacity: 1;
-}
-
-/* ===========================
    HERO / BANNER
 =========================== */
 .hero {
+    background-color: black;
     position: relative;
     height: 100vh;
     overflow: hidden;
@@ -97,7 +75,7 @@ a {
 
 /* Logo à esquerda */
 .nome-loja {
-    font-family: var(--font-title);
+    font-family: var(--font-logo);
     color: var(--dourado);
     font-size: 1.6rem;
     font-weight: 400;
@@ -197,6 +175,7 @@ h1 {
 }
 
 .subtitle {
+    margin-top: 60px;
     font-family: var(--font-body);
     font-weight: 300;
     font-size: clamp(0.85rem, 1.5vw, 1.1rem);
@@ -215,4 +194,143 @@ h1 {
     font-family: var(--font-body);
     font-size: 1rem;
     line-height: 1.8;
+    margin: 80px 0 80px 0
+}
+
+#primeira-secao-clara {
+    display: grid;
+    grid-template-columns: 1fr 1fr; /* duas colunas iguais */
+    gap: 20px;
+    flex-direction: row;
+    justify-content: space-around;
+    align-items: center;
+    padding: 15vh 15vw;
+}
+
+.coluna1 img {
+    width: 400px;
+}
+
+.secao-voyager {
+    position: relative;
+    height: 100vh;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    overflow: hidden;
+    background-color: var(--preto);
+}
+
+/* Imagem de fundo do disco dourado */
+.secao-voyager::before {
+    content: '';
+    position: absolute;
+    inset: 0;
+    background-image: url('./assets/img/golden-record.jpg');
+    background-size: cover;
+    background-position: center;
+    opacity: 0.25; /* sutil, não compete com o texto */
+    z-index: 0;
+}
+
+/* Escurece ainda mais as bordas, foco no centro */
+.secao-voyager::after {
+    content: '';
+    position: absolute;
+    inset: 0;
+    background: radial-gradient(
+        circle at center,
+        rgba(13,13,13,0.3) 0%,
+        rgba(13,13,13,0.95) 75%
+    );
+    z-index: 1;
+}
+
+.voyager-conteudo {
+    position: relative;
+    z-index: 2;
+    max-width: 680px;
+    text-align: center;
+    padding: 0 32px;
+    display: flex;
+    flex-direction: column;
+    gap: 28px;
+}
+
+.voyager-eyebrow {
+    font-family: var(--font-mono);
+    font-size: 0.75rem;
+    letter-spacing: 4px;
+    text-transform: uppercase;
+    color: var(--dourado);
+}
+
+.voyager-texto {
+    font-family: var(--font-body);
+    font-weight: 300;
+    font-size: clamp(1rem, 1.8vw, 1.25rem);
+    line-height: 1.9;
+    color: var(--branco);
+    opacity: 0.85;
+}
+
+.voyager-destaque {
+    font-family: var(--font-title);
+    /*font-style: italic;*/
+    font-size: clamp(1.4rem, 3vw, 2.2rem);
+    line-height: 1.4;
+    color: var(--dourado);
+}
+
+
+
+
+
+footer {
+    background-color: var(--preto);
+    display: grid;
+    grid-template-columns: 1fr 1fr 16vw;
+    justify-content: space-between;
+    padding: 40px 24px;
+    font-family: var(--font-mono);
+}
+
+.redes img {
+    height: 20px;
+    
+}
+
+.titulo-footer {
+    font-weight: 450;
+    margin-bottom: 30px;
+}
+
+
+.formulario-footer {
+    display: flex;
+    flex-direction: column;
+}
+
+.formulario-footer input,
+.formulario-footer textarea {
+    border: 1px;
+    outline: none;
+    font-family: var(--font-mono);
+    background: var(--cinza);
+    color: #898989;
+}
+
+.formulario-footer textarea {
+    margin-top: 15px;
+    height: 50px;
+    width: 350px;
+}
+
+.formulario-footer #submit {
+    margin-top: 15px;
+    width: 64px;
+    height: 30px;
+    border: 20px;
+    border-color: var(--branco);
+    color: var(--branco);
 }
