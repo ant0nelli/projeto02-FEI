@@ -26,7 +26,7 @@ if (produto) {
         const todasCompras = [...compras, ...comprasSalvas];
 
 
-        const novaCompra = { id: 'CP' + String(todasCompras.length + 1).padStart(3, '0'), cliente: idCliente, produto: produto.id, quantidade: 1, valor: produto.preco, data: new Date().toLocaleDateString('pt-BR') }
+        const novaCompra = { id: 'CP' + String(todasCompras.length + 1).padStart(3, '0'), cliente: idCliente, produto: [produto.id], quantidade: [1], valor: produto.preco, data: new Date().toLocaleDateString('pt-BR') }
         console.log(produto);
 
         comprasSalvas.push(novaCompra);

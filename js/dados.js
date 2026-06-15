@@ -26,7 +26,7 @@ const compras = [
   { id: "CP007", cliente: "CL006", produto: ["PD005"], quantidade: [4], valor: 180.75, data: "26/03/2026" },
   { id: "CP008", cliente: "CL015", produto: ["PD008"], quantidade: [2], valor: 210.00, data: "30/03/2026" },
   { id: "CP009", cliente: "CL011", produto: ["PD006"], quantidade: [3], valor: 135.40, data: "04/04/2026" },
-  { id: "CP010", cliente: "CL014", produto: ["PD009", "PD001"], quantidade: [1,2], valor: 75.00, data: "04/04/2026" }
+  { id: "CP010", cliente: "CL014", produto: ["PD009"], quantidade: [1], valor: 75.00, data: "04/04/2026" }
 ];
 
 

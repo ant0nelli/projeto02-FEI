@@ -17,7 +17,7 @@ function isLogged() {
 
 
         const link = document.createElement('a');
-        link.href = "/loja.html"
+        link.href = "./loja.html"
 
         carrinho.parentNode.insertBefore(link, carrinho);
         link.append(carrinho);
@@ -30,7 +30,7 @@ function isLogged() {
         //Verificar se é admin para mostrar o botão do relatório
         if (localStorage.getItem('admin')) {
             const btnRelatorio = document.createElement('a');
-            btnRelatorio.href = '/relatorio.html';
+            btnRelatorio.href = './relatorio.html';
             btnRelatorio.textContent = 'Relatórios'
 
 
