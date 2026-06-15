@@ -12,6 +12,46 @@
     --font-serif: 'Fraunces', serif;
 }
 
+
+header {
+    background-color: black;
+    display: flex;
+    align-items: center;
+    justify-content: space-between;
+    padding: 40px 20px;
+    flex-wrap: wrap;
+    gap: 12px;
+}
+
+header h1,
+header h2 {
+    color: #f5f0e8;
+    margin: 0;
+}
+
+
+.nome-loja {
+    font-family: var(--font-logo);
+    color: var(--dourado);
+    font-size: 1.6rem;
+    font-weight: 400;
+    letter-spacing: 1px;
+}
+
+header a {
+    color: #C8B84A;
+}
+
+nav {
+    display: flex;
+    gap: 24px;
+    flex-wrap: wrap;
+    position: static;
+    transform: none;
+    justify-content: center;
+}
+
+
 .produto-detalhe {
     display: flex;
     flex-wrap: wrap;
