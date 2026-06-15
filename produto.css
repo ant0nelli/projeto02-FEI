@@ -148,3 +148,132 @@ footer {
         text-align: center;
     }
 }
+
+/* Menu lateral carrinho */
+.menu-lateral {
+    position: fixed;
+    top: 0;
+    right: 0;
+    width: 320px;
+    height: 100%;
+    background-color: #ffffff;
+    box-shadow: -2px 0 10px rgba(0, 0, 0, 0.2);
+    padding: 20px;
+    display: flex;
+    flex-direction: column;
+    gap: 15px;
+    overflow-y: auto;
+    z-index: 1000;
+    box-sizing: border-box;
+}
+
+.menu-lateral h2 {
+    font-size: 1.4rem;
+    border-bottom: 1px solid #ddd;
+    padding-bottom: 10px;
+    margin: 0;
+}
+
+.carrinho-lista {
+    display: flex;
+    flex-direction: column;
+    gap: 12px;
+    flex: 1;
+}
+
+.carrinho-card {
+    display: flex;
+    gap: 10px;
+    border-bottom: 1px solid #eee;
+    padding-bottom: 10px;
+}
+
+.carrinho-img {
+    width: 60px;
+    height: 60px;
+    object-fit: cover;
+    border-radius: 4px;
+}
+
+.carrinho-info {
+    display: flex;
+    flex-direction: column;
+    gap: 4px;
+    flex: 1;
+}
+
+.carrinho-nome {
+    font-weight: bold;
+    font-size: 0.9rem;
+    margin: 0;
+}
+
+.carrinho-preco {
+    font-size: 0.85rem;
+    color: #555;
+    margin: 0;
+}
+
+.carrinho-quantidade {
+    display: flex;
+    align-items: center;
+    gap: 8px;
+}
+
+.carrinho-quantidade button {
+    width: 24px;
+    height: 24px;
+    border: 1px solid #ccc;
+    background-color: #f5f5f5;
+    cursor: pointer;
+    border-radius: 4px;
+}
+
+.carrinho-quantidade button:hover {
+    background-color: #e0e0e0;
+}
+
+.btn-remover {
+    align-self: flex-start;
+    background: none;
+    border: none;
+    color: #c0392b;
+    cursor: pointer;
+    font-size: 0.8rem;
+    padding: 0;
+    text-decoration: underline;
+}
+
+.menu-lateral > p {
+    font-weight: bold;
+    font-size: 1.1rem;
+    border-top: 1px solid #ddd;
+    padding-top: 10px;
+    margin: 0;
+}
+
+.menu-lateral > button {
+    padding: 10px;
+    border: none;
+    border-radius: 4px;
+    cursor: pointer;
+    font-size: 0.95rem;
+}
+
+.menu-lateral > button:first-of-type {
+    background-color: #27ae60;
+    color: #fff;
+}
+
+.menu-lateral > button:first-of-type:hover {
+    background-color: #219150;
+}
+
+.menu-lateral > button:last-of-type {
+    background-color: #eee;
+    color: #333;
+}
+
+.menu-lateral > button:last-of-type:hover {
+    background-color: #ddd;
+}

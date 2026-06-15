@@ -17,16 +17,16 @@ const usuarios = [
 ];
 
 const compras = [
-  { id: "CP001", cliente: "CL015", produto: "PD001", quantidade: 3, valor: 150.00, data: "05/03/2026" },
-  { id: "CP002", cliente: "CL003", produto: "PD004", quantidade: 2, valor: 89.90, data: "06/03/2026" },
-  { id: "CP003", cliente: "CL011", produto: "PD002", quantidade: 1, valor: 45.50, data: "08/03/2026" },
-  { id: "CP004", cliente: "CL008", produto: "PD007", quantidade: 5, valor: 320.00, data: "10/03/2026" },
-  { id: "CP005", cliente: "CL012", produto: "PD003", quantidade: 2, valor: 99.99, data: "15/03/2026" },
-  { id: "CP006", cliente: "CL015", produto: "PD010", quantidade: 1, valor: 550.00, data: "20/03/2026" },
-  { id: "CP007", cliente: "CL006", produto: "PD005", quantidade: 4, valor: 180.75, data: "26/03/2026" },
-  { id: "CP008", cliente: "CL015", produto: "PD008", quantidade: 2, valor: 210.00, data: "30/03/2026" },
-  { id: "CP009", cliente: "CL011", produto: "PD006", quantidade: 3, valor: 135.40, data: "04/04/2026" },
-  { id: "CP010", cliente: "CL014", produto: "PD009", quantidade: 1, valor: 75.00, data: "04/04/2026" }
+  { id: "CP001", cliente: "CL015", produto: ["PD001"], quantidade: [3], valor: 150.00, data: "05/03/2026" },
+  { id: "CP002", cliente: "CL003", produto: ["PD004"], quantidade: [2], valor: 89.90, data: "06/03/2026" },
+  { id: "CP003", cliente: "CL011", produto: ["PD002"], quantidade: [1], valor: 45.50, data: "08/03/2026" },
+  { id: "CP004", cliente: "CL008", produto: ["PD007"], quantidade: [5], valor: 320.00, data: "10/03/2026" },
+  { id: "CP005", cliente: "CL012", produto: ["PD003"], quantidade: [2], valor: 99.99, data: "15/03/2026" },
+  { id: "CP006", cliente: "CL015", produto: ["PD010"], quantidade: [1], valor: 550.00, data: "20/03/2026" },
+  { id: "CP007", cliente: "CL006", produto: ["PD005"], quantidade: [4], valor: 180.75, data: "26/03/2026" },
+  { id: "CP008", cliente: "CL015", produto: ["PD008"], quantidade: [2], valor: 210.00, data: "30/03/2026" },
+  { id: "CP009", cliente: "CL011", produto: ["PD006"], quantidade: [3], valor: 135.40, data: "04/04/2026" },
+  { id: "CP010", cliente: "CL014", produto: ["PD009", "PD001"], quantidade: [1,2], valor: 75.00, data: "04/04/2026" }
 ];
 
 
@@ -105,15 +105,6 @@ const produtos = [
     descricao: "Disco de vinil de 'Caçador de Mim', de Milton Nascimento, com a icônica faixa-título e participações de Ney Matogrosso e da banda Roupa Nova."
 },
   {
-    id: "PD005",
-    nome: "Nirvana - Nevermind",
-    lancamento: 1991,
-    genero: "Rock",
-    preco: 480.00,
-    imagem: "assets/img/produtos/nevermind.webp",
-    descricao: "Vinil do clássico 'Nevermind' do Nirvana, trazendo o grunge dos anos 90 em edição de colecionador, com encarte ilustrado."
-  },
-{
     id: "PD009",
     nome: "Cartola - Cartola (1974)",
     lancamento: 1974,
@@ -153,7 +144,7 @@ const produtos = [
 
 
 {
-    id: "PD0012",
+    id: "PD012",
     nome: "Marcelo D2 - Assim Tocam os Meus Tambores",
     lancamento: 2020,
     genero: "Rap",

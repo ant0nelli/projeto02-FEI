@@ -16,8 +16,8 @@ function buscarCompras() {
 
     //Arrumar o input das datas para poder comparar no relatório
     let novoFiltroData = '';
-    if(filtroData){
-        const [ano,mes,dia] = filtroData.split('-');
+    if (filtroData) {
+        const [ano, mes, dia] = filtroData.split('-');
         novoFiltroData = `${dia}/${mes}/${ano}`
     }
 
@@ -40,9 +40,9 @@ function buscarCompras() {
 
         if (filtroPreco && parseFloat(c.valor) !== parseFloat(filtroPreco)) return false;
 
-        if (filtroQnt && c.quantidade !== parseInt(filtroQnt)) return false;
+        if (filtroQnt && !c.quantidade.includes(parseInt(filtroQnt))) return false;
 
-        if (filtroProduto && !c.produto.toLowerCase().includes(filtroProduto)) return false;
+        if (filtroProduto && !c.produto.some(p => p.toLowerCase().includes(filtroProduto))) return false;
 
         return true;
     });
