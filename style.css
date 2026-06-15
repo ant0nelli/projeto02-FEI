@@ -1,0 +1,429 @@
+:root {
+    --preto: #0D0D0D;
+    --branco: #fff9f1;
+    --dourado: #C8B84A;
+    --cinza: #2A2A2A;
+    --vinho: #8C3B2E;
+
+    --font-title: 'Oswald', sans-serif;
+    --font-logo: 'Alien Block', sans-serif;
+    --font-body: 'DM Sans', sans-serif;
+    --font-mono: 'IBM Plex Mono', monospace;
+    --font-serif: 'Fraunces', serif;
+}
+
+
+
+/*======================== Header =============================*/
+
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+}
+
+
+header {
+    background-color: black;
+    display: flex;
+    align-items: center;
+    justify-content: space-between;
+    padding: 40px 20px;
+    flex-wrap: wrap;
+    gap: 12px;
+}
+
+header h1,
+header h2 {
+    color: #f5f0e8;
+    margin: 0;
+}
+
+header a {
+    color: #C8B84A;
+}
+
+nav {
+    display: flex;
+    gap: 24px;
+    flex-wrap: wrap;
+    position: static;
+    transform: none;
+    justify-content: center;
+}
+
+@media (min-width: 768px) {
+    nav {
+        position: absolute;
+        left: 50%;
+        transform: translateX(-55%);
+    }
+}
+
+@media (max-width: 320px) {
+    header h1, header h2 {
+        font-size: 1.1rem;
+    }
+}
+
+
+
+/*======================== Body ======================*/
+body {
+    min-height: 100vh;
+    display: flex;
+    flex-direction: column;
+}
+
+main {
+    flex: 1;
+}
+
+
+
+
+
+h1 {
+    text-align: center;
+    padding: 1em;
+}
+
+form {
+    text-align: center;
+    padding: 30px;
+}
+
+input {
+    margin: 10px;
+}
+
+/* Login */
+.email-icon {
+    width: 30px;
+    height: auto;
+    transform: translateY(8px);
+}
+
+.password-icon {
+    width: 20px;
+    transform: translateY(2px);
+}
+
+.cpf-icon {
+    width: 30px;
+    height: auto;
+    transform: translateY(4px);
+}
+
+.pessoa-icon {
+    width: 30px;
+    height: 30px;
+    transform: translateY(8px);
+}
+
+.nome-loja {
+    font-family: var(--font-logo);
+    color: var(--dourado);
+    font-size: 1.6rem;
+    font-weight: 400;
+    letter-spacing: 1px;
+}
+
+
+.botao-login {
+    background: var(--dourado);
+    color: var(--preto);
+    font-family: var(--font-body);
+    font-weight: 600;
+    font-size: 0.95rem;
+    padding: 10px 28px;
+    border-radius: 50px;
+    transition: background 0.2s ease, transform 0.15s ease;
+    display: inline-block;
+}
+
+.botao-login:hover {
+    background: #d9c95a;
+    transform: scale(1.03);
+    color: var(--preto);
+}
+
+/* Relatórios */
+
+.resultado-tabela {
+    width: 100%;
+    border-collapse: collapse;
+    margin-top: 20px;
+}
+
+.resultado-tabela th,
+.resultado-tabela td {
+    padding: 10px 20px;
+    text-align: left;
+    border-bottom: 1px solid #ddd;
+}
+
+.resultado-tabela th {
+    background-color: #C8B84A;
+    color: black;
+}
+
+.resultado-tabela tr:hover {
+    background-color: #f5f5f5;
+}
+
+.resultado-tabela {
+    width: 100%;
+    border-collapse: collapse;
+    margin-top: 20px;
+    min-width: 600px; 
+    margin-bottom: 50px;
+}
+
+
+#buscar-clientes-cadastrados {
+    display: block;
+    margin: 0 auto;
+
+}
+
+#espaco-tabela {
+    min-height: 600px;
+    overflow-x: auto;
+}
+
+
+
+
+
+
+/*Layout formulário  */
+.formulario-busca {
+    display: flex;
+    flex-wrap: wrap;
+    justify-content: center;
+    gap: 5px 15px;
+    /* 5px de espaço vertical, 15px entre as colunas */
+    max-width: 900px;
+    /* Mantém o formulário no meio da tela */
+    margin: 0 auto;
+    padding: 30px 20px;
+}
+
+.formulario-busca::before {
+    content: "";
+    width: 100%;
+    order: 98;
+}
+
+.formulario-busca label {
+    width: calc(33.333% - 15px);
+    text-align: left;
+    justify-content: center;
+    margin-left: 5px;
+    font-weight: bold;
+    color: var(--cinza);
+    align-self: flex-end;
+    margin-top: 15px;
+    margin-bottom: 0;
+    display: block;
+}
+
+.formulario-busca input {
+    width: calc(33.333% - 15px);
+    padding: 12px;
+    border: 1px solid #ccc;
+    border-radius: 6px;
+    box-sizing: border-box;
+    background-color: white;
+    font-family: var(--font-body);
+    height: 45px;
+}
+
+/* Estilo e posição dos Botões */
+.formulario-busca button {
+    order: 99;
+    margin: 25px 10px 0 10px;
+    width: 120px;
+}
+
+
+
+/* Produtos */
+/* Container dos produtos */
+#produtos {
+    display: flex;
+    flex-wrap: wrap;
+    gap: 20px;
+    justify-content: center;
+    padding: 20px;
+}
+
+/* Estilo do card */
+.produto-card {
+    display: grid;
+    border: 1px solid #ddd;
+    border-radius: 8px;
+    padding: 15px;
+    width: 25vw;
+    height: 25vw;
+    transition: transform 0.2s;
+    overflow: hidden;
+    position: relative;
+    align-items: center;
+    justify-content: center;
+}
+
+.produto-overlay {
+    background: rgba(42, 42, 42, 0.75);
+    position: absolute;
+    inset: 0;
+    color: #fff;
+    display: flex;
+    flex-direction: column;
+    justify-content: space-between;
+    /* topo vai pra cima, descrição pra baixo */
+    align-items: center;
+    text-align: center;
+    padding: 16px;
+    transition: opacity 0.3s ease;
+    opacity: 0;
+}
+
+.produto-overlay-topo {
+    flex: 1;
+    display: flex;
+    flex-direction: column;
+    justify-content: center;
+    /* nome+info centralizados no espaço restante */
+    align-items: center;
+}
+
+.produto-card:hover .produto-overlay {
+    opacity: 1;
+}
+
+.produto-descricao {
+    font-size: 0.8em;
+    font-family: var(--font-body);
+    text-align: center;
+    width: 100%;
+    margin: 0 0 2vw 0;
+    /* remove o margin-top: auto */
+
+}
+
+
+
+.produto-nome {
+    font-family: var(--font-body);
+    font-weight: 800;
+    font-size: 2rem;
+}
+
+.produto-info {
+    font-family: var(--font-mono);
+}
+
+
+
+
+
+
+.produto-card:hover {
+    transform: scale(1.05);
+    box-shadow: 0 4px 15px rgba(0, 0, 0, 0.1);
+}
+
+.produto-img {
+    height: 100%;
+    width: 100%;
+    border-radius: 8px;
+    object-fit: contain;
+}
+
+.produto-preco {
+    font-weight: bold;
+    color: #2c3e50;
+    font-size: 1.2rem;
+    margin: 10px;
+}
+
+
+
+button {
+    margin: 5px;
+    padding: 8px 12px;
+    cursor: pointer;
+    border-radius: 5px;
+    border: none;
+    background-color: #C8B84A;
+    color: black;
+}
+
+button:hover {
+    transform: scale(1.05);
+    box-shadow: 0 4px 15px rgba(0, 0, 0, 0.1);
+    background-color: #8d7637;
+}
+
+button:active {
+    background-color: #806316;
+}
+
+h3 {
+    margin: 15px;
+}
+
+/* Footer */
+
+
+
+footer {
+    background-color: var(--preto);
+    display: grid;
+    grid-template-columns: 1fr 1fr 16vw;
+    justify-content: space-between;
+    padding: 40px 24px;
+    font-family: var(--font-mono);
+}
+
+.redes img {
+    height: 20px;
+
+}
+
+.titulo-footer {
+    font-weight: 450;
+    margin-bottom: 30px;
+}
+
+
+.formulario-footer {
+    display: flex;
+    flex-direction: column;
+}
+
+.formulario-footer input,
+.formulario-footer textarea {
+    border: 1px;
+    outline: none;
+    font-family: var(--font-mono);
+    background: var(--cinza);
+    color: #898989;
+}
+
+.formulario-footer textarea {
+    margin-top: 15px;
+    height: 50px;
+    width: 350px;
+}
+
+.formulario-footer #submit {
+    margin-top: 15px;
+    width: 64px;
+    height: 30px;
+    border: 20px;
+    border-color: var(--branco);
+    color: var(--branco);
+}

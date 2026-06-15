@@ -1,0 +1,279 @@
+:root {
+    --preto:   #0D0D0D;
+    --branco:  #fff9f1;
+    --dourado: #C8B84A;
+    --cinza:   #2A2A2A;
+    --vinho:   #8C3B2E;
+
+    --font-title: 'Oswald', sans-serif;
+    --font-logo: 'Alien Block', sans-serif;
+    --font-body:  'DM Sans', sans-serif;
+    --font-mono:  'IBM Plex Mono', monospace;
+    --font-serif: 'Fraunces', serif;
+}
+
+.produto-detalhe {
+    display: flex;
+    flex-wrap: wrap;
+    gap: 40px;
+    max-width: 1000px;
+    margin: 60px auto;
+    padding: 0 20px;
+    align-items: flex-start;
+}
+
+/* Imagem do produto */
+#produto-img {
+    flex: 1 1 350px;
+    max-width: 100%;
+    border-radius: 12px;
+    border: 1px solid #ddd;
+}
+
+/* Coluna de informações */
+.produto-info-detalhe {
+    flex: 1 1 350px;
+    display: flex;
+    flex-direction: column;
+}
+
+#produto-nome {
+    text-align: left;
+    padding: 0;
+    margin-bottom: 8px;
+    font-size: 2rem;
+}
+
+#produto-genero-lancamento {
+    color: #888;
+    font-size: 0.95rem;
+    margin-bottom: 20px;
+}
+
+#produto-preco {
+    font-weight: bold;
+    color: #2c3e50;
+    font-size: 1.8rem;
+    margin-bottom: 20px;
+}
+
+#produto-descricao {
+    font-size: 1rem;
+    line-height: 1.6;
+    color: #444;
+    margin-bottom: 30px;
+}
+
+/* Botões da página de produto ocupam a largura toda */
+.produto-info-detalhe button {
+    width: 100%;
+    padding: 14px;
+    font-size: 1rem;
+    margin: 6px 0;
+}
+
+
+footer {
+    background-color: var(--preto);
+    display: grid;
+    grid-template-columns: 1fr 1fr 16vw;
+    justify-content: space-between;
+    padding: 40px 24px;
+    font-family: var(--font-mono);
+    color: var(--branco)
+}
+
+.redes img {
+    height: 20px;
+    
+}
+
+.titulo-footer {
+    font-weight: 450;
+    margin-bottom: 30px;
+}
+
+
+.formulario-footer {
+    display: flex;
+    flex-direction: column;
+}
+
+.formulario-footer input,
+.formulario-footer textarea {
+    border: 1px;
+    outline: none;
+    font-family: var(--font-mono);
+    background: var(--cinza);
+    color: #898989;
+}
+
+.formulario-footer textarea {
+    margin-top: 15px;
+    height: 50px;
+    width: 350px;
+}
+
+.formulario-footer #submit {
+    margin-top: 15px;
+    width: 64px;
+    height: 30px;
+    border: 20px;
+    border-color: var(--branco);
+    color: var(--branco);
+}
+
+/* Logo à esquerda */
+.nome-loja {
+    font-family: var(--font-logo);
+    color: var(--dourado);
+    font-size: 1.6rem;
+    font-weight: 400;
+    letter-spacing: 1px;
+}
+
+/* Responsiv */
+@media (max-width: 768px) {
+    .produto-detalhe {
+        flex-direction: column;
+        margin: 30px auto;
+    }
+
+    #produto-nome {
+        text-align: center;
+    }
+
+    #produto-genero-lancamento,
+    #produto-preco {
+        text-align: center;
+    }
+}
+
+/* Menu lateral carrinho */
+.menu-lateral {
+    position: fixed;
+    top: 0;
+    right: 0;
+    width: 320px;
+    height: 100%;
+    background-color: #ffffff;
+    box-shadow: -2px 0 10px rgba(0, 0, 0, 0.2);
+    padding: 20px;
+    display: flex;
+    flex-direction: column;
+    gap: 15px;
+    overflow-y: auto;
+    z-index: 1000;
+    box-sizing: border-box;
+}
+
+.menu-lateral h2 {
+    font-size: 1.4rem;
+    border-bottom: 1px solid #ddd;
+    padding-bottom: 10px;
+    margin: 0;
+}
+
+.carrinho-lista {
+    display: flex;
+    flex-direction: column;
+    gap: 12px;
+    flex: 1;
+}
+
+.carrinho-card {
+    display: flex;
+    gap: 10px;
+    border-bottom: 1px solid #eee;
+    padding-bottom: 10px;
+}
+
+.carrinho-img {
+    width: 60px;
+    height: 60px;
+    object-fit: cover;
+    border-radius: 4px;
+}
+
+.carrinho-info {
+    display: flex;
+    flex-direction: column;
+    gap: 4px;
+    flex: 1;
+}
+
+.carrinho-nome {
+    font-weight: bold;
+    font-size: 0.9rem;
+    margin: 0;
+}
+
+.carrinho-preco {
+    font-size: 0.85rem;
+    color: #555;
+    margin: 0;
+}
+
+.carrinho-quantidade {
+    display: flex;
+    align-items: center;
+    gap: 8px;
+}
+
+.carrinho-quantidade button {
+    width: 24px;
+    height: 24px;
+    border: 1px solid #ccc;
+    background-color: #f5f5f5;
+    cursor: pointer;
+    border-radius: 4px;
+}
+
+.carrinho-quantidade button:hover {
+    background-color: #e0e0e0;
+}
+
+.btn-remover {
+    align-self: flex-start;
+    background: none;
+    border: none;
+    color: #c0392b;
+    cursor: pointer;
+    font-size: 0.8rem;
+    padding: 0;
+    text-decoration: underline;
+}
+
+.menu-lateral > p {
+    font-weight: bold;
+    font-size: 1.1rem;
+    border-top: 1px solid #ddd;
+    padding-top: 10px;
+    margin: 0;
+}
+
+.menu-lateral > button {
+    padding: 10px;
+    border: none;
+    border-radius: 4px;
+    cursor: pointer;
+    font-size: 0.95rem;
+}
+
+.menu-lateral > button:first-of-type {
+    background-color: #27ae60;
+    color: #fff;
+}
+
+.menu-lateral > button:first-of-type:hover {
+    background-color: #219150;
+}
+
+.menu-lateral > button:last-of-type {
+    background-color: #eee;
+    color: #333;
+}
+
+.menu-lateral > button:last-of-type:hover {
+    background-color: #ddd;
+}

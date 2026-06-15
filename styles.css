@@ -1,0 +1,336 @@
+/* ===========================
+   VARIÁVEIS
+=========================== */
+:root {
+    --preto:   #0D0D0D;
+    --branco:  #fff9f1;
+    --dourado: #C8B84A;
+    --cinza:   #2A2A2A;
+    --vinho:   #8C3B2E;
+
+    --font-title: 'Oswald', sans-serif;
+    --font-logo: 'Alien Block', sans-serif;
+    --font-body:  'DM Sans', sans-serif;
+    --font-mono:  'IBM Plex Mono', monospace;
+    --font-serif: 'Fraunces', serif;
+}
+
+/* ===========================
+   RESET
+=========================== */
+*, *::before, *::after {
+    box-sizing: border-box;
+    margin: 0;
+    padding: 0;
+}
+
+body {
+
+    color: var(--branco);
+    font-family: var(--font-body);
+}
+
+a {
+    color: var(--branco);
+    text-decoration: none;
+}
+
+/* ===========================
+   HERO / BANNER
+=========================== */
+.hero {
+    background-color: black;
+    position: relative;
+    height: 100vh;
+    overflow: hidden;
+    display: flex;
+    flex-direction: column;
+}
+
+/* Textura de fundo com filtro dourado */
+.hero::before {
+    content: '';
+    position: absolute;
+    inset: 0;
+    background-image: url('./assets/img/vynil-background1.jpg');
+    background-attachment: scroll;
+    background-size: cover;
+    background-position: center;
+    filter: sepia(1) hue-rotate(10deg) saturate(1.5) brightness(0.55) opacity(0.35);
+    z-index: 0;
+}
+
+
+.hero > * {
+    position: relative;
+    z-index: 1;
+}
+
+.barra-superior {
+    display: flex;
+    justify-content: space-between;
+    align-items: flex-start;
+    padding: 36px 48px 0;
+}
+
+/* Logo à esquerda */
+.nome-loja {
+    font-family: var(--font-logo);
+    color: var(--dourado);
+    font-size: 1.6rem;
+    font-weight: 400;
+    letter-spacing: 1px;
+}
+
+.barra-direita {
+    display: flex;
+    flex-direction: column;
+    align-items: flex-end;
+    gap: 16px;
+}
+
+/* Botão login oval */
+.botao-login {
+    background: var(--dourado);
+    color: var(--preto);
+    font-family: var(--font-body);
+    font-weight: 600;
+    font-size: 0.95rem;
+    padding: 10px 28px;
+    border-radius: 50px;
+    transition: background 0.2s ease, transform 0.15s ease;
+    display: inline-block;
+}
+
+.botao-login:hover {
+    background: #d9c95a;
+    transform: scale(1.03);
+    color: var(--preto);
+}
+
+
+.carrinho-logo {
+    height: 40px;
+}
+
+/* Botão logout igual ao botão login */
+#botao-logout {
+    background: var(--dourado);
+    color: var(--preto);
+    font-family: var(--font-body);
+    font-weight: 600;
+    font-size: 0.70rem;
+    padding: 10px 20px;
+    border-radius: 50px;
+    transition: background 0.2s ease, transform 0.15s ease;
+    display: inline-block;
+}
+
+
+/* Menu vertical à direita */
+.menu-vertical {
+    display: flex;
+    flex-direction: column;
+    align-items: flex-end;
+    gap: 10px;
+}
+
+.menu-vertical a {
+    font-size: 0.95rem;
+    color: var(--branco);
+    opacity: 0.75;
+    transition: opacity 0.2s ease;
+    font-weight: 300;
+}
+
+.menu-vertical a:hover {
+    opacity: 1;
+}
+
+.texto-principal {
+    flex: 1;
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+    justify-content: center;
+    gap: 12px;
+    text-align: center;
+    padding: 0 48px;
+}
+
+h1 {
+    font-family: var(--font-title);
+    font-weight: 700;
+    color: var(--branco);
+    font-size: clamp(4rem, 12vw, 10rem);
+    line-height: 1;
+    letter-spacing: -1px;
+}
+
+
+.letra {
+    font-family: 'Cormorant Garamond', serif;
+    font-style: italic;
+    font-weight: 300;
+}
+
+.subtitle {
+    margin-top: 60px;
+    font-family: var(--font-body);
+    font-weight: 300;
+    font-size: clamp(0.85rem, 1.5vw, 1.1rem);
+    color: var(--branco);
+    opacity: 0.65;
+    letter-spacing: 2px;
+    text-transform: lowercase;
+}
+
+
+
+.secao-clara {
+    background: #fff;
+    color: #111;
+    padding: 80px 48px;
+    font-family: var(--font-body);
+    font-size: 1rem;
+    line-height: 1.8;
+    margin: 80px 0 80px 0
+}
+
+#primeira-secao-clara {
+    display: grid;
+    grid-template-columns: 1fr 1fr; /* duas colunas iguais */
+    gap: 20px;
+    flex-direction: row;
+    justify-content: space-around;
+    align-items: center;
+    padding: 15vh 15vw;
+}
+
+.coluna1 img {
+    width: 400px;
+}
+
+.secao-voyager {
+    position: relative;
+    height: 100vh;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    overflow: hidden;
+    background-color: var(--preto);
+}
+
+/* Imagem de fundo do disco dourado */
+.secao-voyager::before {
+    content: '';
+    position: absolute;
+    inset: 0;
+    background-image: url('./assets/img/golden-record.jpg');
+    background-size: cover;
+    background-position: center;
+    opacity: 0.25; /* sutil, não compete com o texto */
+    z-index: 0;
+}
+
+/* Escurece ainda mais as bordas, foco no centro */
+.secao-voyager::after {
+    content: '';
+    position: absolute;
+    inset: 0;
+    background: radial-gradient(
+        circle at center,
+        rgba(13,13,13,0.3) 0%,
+        rgba(13,13,13,0.95) 75%
+    );
+    z-index: 1;
+}
+
+.voyager-conteudo {
+    position: relative;
+    z-index: 2;
+    max-width: 680px;
+    text-align: center;
+    padding: 0 32px;
+    display: flex;
+    flex-direction: column;
+    gap: 28px;
+}
+
+.voyager-eyebrow {
+    font-family: var(--font-mono);
+    font-size: 0.75rem;
+    letter-spacing: 4px;
+    text-transform: uppercase;
+    color: var(--dourado);
+}
+
+.voyager-texto {
+    font-family: var(--font-body);
+    font-weight: 300;
+    font-size: clamp(1rem, 1.8vw, 1.25rem);
+    line-height: 1.9;
+    color: var(--branco);
+    opacity: 0.85;
+}
+
+.voyager-destaque {
+    font-family: var(--font-title);
+    /*font-style: italic;*/
+    font-size: clamp(1.4rem, 3vw, 2.2rem);
+    line-height: 1.4;
+    color: var(--dourado);
+}
+
+
+
+
+
+footer {
+    background-color: var(--preto);
+    display: grid;
+    grid-template-columns: 1fr 1fr 16vw;
+    justify-content: space-between;
+    padding: 40px 24px;
+    font-family: var(--font-mono);
+}
+
+.redes img {
+    height: 20px;
+    
+}
+
+.titulo-footer {
+    font-weight: 450;
+    margin-bottom: 30px;
+}
+
+
+.formulario-footer {
+    display: flex;
+    flex-direction: column;
+}
+
+.formulario-footer input,
+.formulario-footer textarea {
+    border: 1px;
+    outline: none;
+    font-family: var(--font-mono);
+    background: var(--cinza);
+    color: #898989;
+}
+
+.formulario-footer textarea {
+    margin-top: 15px;
+    height: 50px;
+    width: 350px;
+}
+
+.formulario-footer #submit {
+    margin-top: 15px;
+    width: 64px;
+    height: 30px;
+    border: 20px;
+    border-color: var(--branco);
+    color: var(--branco);
+}

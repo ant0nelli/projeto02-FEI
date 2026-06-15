@@ -1,0 +1,100 @@
+<!DOCTYPE html>
+<html lang="pt-br">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Alien+Block&family=Anton&family=Archivo+Black&family=Fraunces:ital,opsz,wght@0,9..144,100..900;1,9..144,100..900&family=IBM+Plex+Mono:ital,wght@0,100;0,200;0,300;0,400;0,500;0,600;0,700;1,100;1,200;1,300;1,400;1,500;1,600;1,700&family=Oswald:wght@200..700&display=swap" rel="stylesheet">
+    
+    <link rel="stylesheet" href="style.css">
+    <title>Relatório</title>
+</head>
+
+<body>
+
+
+    <header>
+        <nav>
+            <h2><a href="relatorio.html">Relatórios de clientes</a></h2>
+            <h2><a href="relatorio-busca-clientes.html">Busca de Clientes</a></h2>
+            <h2>Busca de Compras</h2>
+        </nav>
+        <h2><a href="index.html">Home</a></h2>
+        <h2><button id="logout">Logout</button></h2>
+    </header>
+
+
+    <main>
+        <h1>Buscar compras</h1>
+        <form onsubmit="return false" class="formulario-busca">
+
+            <!-- Campos separados para buscar as compras -->
+            <label for="input-id-compra">ID da Compra</label>
+            <input type="text" placeholder="CP001" id="input-id-compra">
+
+            <label for="input-id-cliente">Cliente</label>
+            <input type="text" placeholder="CL001" id="input-id-cliente">
+
+            <label for="input-id-produto">Produto</label>
+            <input type="text" placeholder="PD001" id="input-id-produto">
+
+            <label for="input-data">Data da Compra</label>
+            <input type="date" id="input-data">
+
+            <label for="input-quantidade">Quantidade</label>
+            <input type="number" placeholder="1" id="input-quantidade">
+
+            <label for="input-preco">Valor total R$</label>
+            <input type="number" placeholder="100" id="input-preco">
+
+            <button id="buscar-compras">Buscar</button>
+
+            <button type="reset" id="btn-limpar">Limpar</button>
+
+        </form>
+        <div id="espaco-tabela"></div>
+        <table class="resultado-tabela"></table>
+    </main>
+
+
+    <footer>
+
+        <div class="footer-infos">
+            <p class="nome-loja" style="margin-bottom: 20px;">PhONO</p>
+            <p>Contato</p>
+            <p>Política de devolução</p>
+                    
+        </div>
+
+        <div class="formulario-footer">
+            <p class="titulo-footer">Formulário de contato</p>
+            <div class="infos-user">
+                <input type="text" placeholder="Nome">
+                <input type="email" placeholder="Seu Email">
+            </div>
+            <textarea placeholder="Assunto"></textarea>
+            <input type="submit" id="submit" value="Enviar">
+        </div>
+
+        <div class="conecte-se">
+        <p class="titulo-footer">Conecte-se</p>
+        <div class="redes">
+                <a href="facebook.com"><img src="assets/icon/facebook.png" alt="Facebook" class="redes-sociais"></a>
+                <a href="instagram.com"><img src="assets/icon/instagram.png" alt="Instagram" class="redes-sociais">
+                </a>
+                <a href="bluesky.com"><img src="assets/icon/bluesky.svg" alt="bluesky" class="redes-sociais"></a>
+                <a href="x.com"><img src="assets/icon/x.png" alt="X" class="redes-sociais"></a>
+                <a href="open.spotify.com"><img src="assets/icon/spotify.svg" alt="spotify" class="redes-sociais"></a>
+        </div>
+        </div>
+
+    </footer>
+
+
+    <script src="js/dados.js"></script>
+    <script src="js/buscar-compras.js"></script>
+</body>
+
+</html>
