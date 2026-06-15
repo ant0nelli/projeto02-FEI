@@ -2,7 +2,7 @@ function isLogged() {
     const logado = localStorage.getItem('logado');
     if (logado) {
 
-        const login = document.getElementById('botao-login');
+        const login = document.querySelector('.botao-login');
 
         const logout = document.createElement('button');
         logout.id = 'botao-logout';
@@ -39,33 +39,6 @@ card.innerHTML = `
     </div>
 `;
 
-
-  //  card.querySelector('button').addEventListener('click', function () {
-   //    const logado = localStorage.getItem('logado');
-   //    if (!logado) {
-   //        alert("É necessário estar logado para fazer uma compra.")
-   //        window.location.href = 'login.html';
-   //    } else {
-
-   //        const idCliente = localStorage.getItem('idCliente');
-
-
-   //        const comprasSalvas = JSON.parse(localStorage.getItem('compras')) || [];
-   //        const todasCompras = [...compras, ...comprasSalvas];
-
-
-   //        const novaCompra = {id: 'CP' + String(todasCompras.length + 1).padStart(3, '0'), cliente: idCliente, produto: produto.id, quantidade: 1, valor: produto.preco, data: new Date().toLocaleDateString('pt-BR')}
-   //        console.log(produto);
-
-   //        comprasSalvas.push(novaCompra);
-   //        localStorage.setItem('compras', JSON.stringify(comprasSalvas));
-
-
-   //        alert('Compra do produto ' + produto.nome + ' realizada com sucesso!');
-
-   //    }
-
-  //  });
 
     card.addEventListener('click', function () { //redireciona para a página do produto passando as infos
         window.location.href = `produto.html?id=${produto.id}`;

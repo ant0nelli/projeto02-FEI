@@ -57,4 +57,4 @@ function isLogged() {
 
     }
 }
-isLogged();
+document.addEventListener("DOMContentLoaded", isLogged);

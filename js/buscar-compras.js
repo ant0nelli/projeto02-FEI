@@ -14,6 +14,13 @@ function buscarCompras() {
     const filtroQnt = document.getElementById('input-quantidade').value;
     const filtroPreco = document.getElementById('input-preco').value;
 
+    //Arrumar o input das datas para poder comparar no relatório
+    let novoFiltroData = '';
+    if(filtroData){
+        const [ano,mes,dia] = filtroData.split('-');
+        novoFiltroData = `${dia}/${mes}/${ano}`
+    }
+
 
     const tabela = document.querySelector('.resultado-tabela');
     tabela.innerHTML = '';
@@ -29,7 +36,7 @@ function buscarCompras() {
 
         if (filtroCliente && !c.cliente.toLowerCase().includes(filtroCliente)) return false;
 
-        if (filtroData && c.data !== filtroData) return false;
+        if (novoFiltroData && c.data !== novoFiltroData) return false;
 
         if (filtroPreco && parseFloat(c.valor) !== parseFloat(filtroPreco)) return false;
 
